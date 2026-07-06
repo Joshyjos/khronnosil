@@ -1,0 +1,430 @@
+fileFormatVersion: 2
+guid: 73db17b1183bb704facf63e62fecd514
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5686165183822363000
+    second: Bones_Marksman_Death_0
+  - first:
+      213: 995893686693491621
+    second: Bones_Marksman_Death_1
+  - first:
+      213: -6988205917917994921
+    second: Bones_Marksman_Death_2
+  - first:
+      213: -2504312677209023977
+    second: Bones_Marksman_Death_3
+  - first:
+      213: -4145540162239656960
+    second: Bones_Marksman_Death_4
+  - first:
+      213: -8356211542146753626
+    second: Bones_Marksman_Death_5
+  - first:
+      213: 38503383695416685
+    second: Bones_Marksman_Death_6
+  - first:
+      213: -5139775716424308866
+    second: Bones_Marksman_Death_7
+  - first:
+      213: -8956925866096006142
+    second: Bones_Marksman_Death_8
+  - first:
+      213: -3380156692000084898
+    second: Bones_Marksman_Death_9
+  - first:
+      213: 192301081706264025
+    second: Bones_Marksman_Death_10
+  - first:
+      213: -3872334476312649808
+    second: Bones_Marksman_Death_11
+  - first:
+      213: 6710623959729266802
+    second: Bones_Marksman_Death_12
+  - first:
+      213: 4947905269478410132
+    second: Bones_Marksman_Death_13
+  - first:
+      213: 8110598377587043328
+    second: Bones_Marksman_Death_14
+  - first:
+      213: -1554956943028920371
+    second: Bones_Marksman_Death_15
+  - first:
+      213: 3317188331983870178
+    second: Bones_Marksman_Death_16
+  - first:
+      213: -7590936858098476758
+    second: Bones_Marksman_Death_17
+  - first:
+      213: -5135767049692030302
+    second: Bones_Marksman_Death_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879fcebab1159ee40800000000000000
+      internalID: 5686165183822363000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 128
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a37b65180022dd00800000000000000
+      internalID: 995893686693491621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_3
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 127
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ad27473e4ee3dd0800000000000000
+      internalID: -2504312677209023977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 127
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd25220e5c80c80800000000000000
+      internalID: -8356211542146753626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_14
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 63
+        width: 50
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c6feba042ae8070800000000000000
+      internalID: 8110598377587043328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 63
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfdbb916eeab6ae0800000000000000
+      internalID: -1554956943028920371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 63
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e818f47635090e20800000000000000
+      internalID: 3317188331983870178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_17
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 63
+        width: 54
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29de94652397a690800000000000000
+      internalID: -7590936858098476758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Death_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 121
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa53f924171ab8b0800000000000000
+      internalID: -5135767049692030302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9e23c6082e3f016439733ce7dd4d82a7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_Marksman_Death_0: 5686165183822363000
+      Bones_Marksman_Death_1: 995893686693491621
+      Bones_Marksman_Death_10: 192301081706264025
+      Bones_Marksman_Death_11: -3872334476312649808
+      Bones_Marksman_Death_12: 6710623959729266802
+      Bones_Marksman_Death_13: 4947905269478410132
+      Bones_Marksman_Death_14: 8110598377587043328
+      Bones_Marksman_Death_15: -1554956943028920371
+      Bones_Marksman_Death_16: 3317188331983870178
+      Bones_Marksman_Death_17: -7590936858098476758
+      Bones_Marksman_Death_18: -5135767049692030302
+      Bones_Marksman_Death_2: -6988205917917994921
+      Bones_Marksman_Death_3: -2504312677209023977
+      Bones_Marksman_Death_4: -4145540162239656960
+      Bones_Marksman_Death_5: -8356211542146753626
+      Bones_Marksman_Death_6: 38503383695416685
+      Bones_Marksman_Death_7: -5139775716424308866
+      Bones_Marksman_Death_8: -8956925866096006142
+      Bones_Marksman_Death_9: -3380156692000084898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

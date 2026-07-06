@@ -1,0 +1,1534 @@
+fileFormatVersion: 2
+guid: 70d00ba240a476348826a2ce314a57dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6617754121065537029
+    second: Zomved_Full_0
+  - first:
+      213: -1396240427776019516
+    second: Zomved_Full_1
+  - first:
+      213: -7552204955916630678
+    second: Zomved_Full_2
+  - first:
+      213: -6673370087704501520
+    second: Zomved_Full_3
+  - first:
+      213: -8601734841418123007
+    second: Zomved_Full_4
+  - first:
+      213: 4969876367997652668
+    second: Zomved_Full_5
+  - first:
+      213: 3423207346138164999
+    second: Zomved_Full_6
+  - first:
+      213: 8199816632106298253
+    second: Zomved_Full_7
+  - first:
+      213: -9015645137415250784
+    second: Zomved_Full_8
+  - first:
+      213: 3640908646347653251
+    second: Zomved_Full_9
+  - first:
+      213: -8657621166125047304
+    second: Zomved_Full_10
+  - first:
+      213: 7715677566762668035
+    second: Zomved_Full_11
+  - first:
+      213: 4112987362518440848
+    second: Zomved_Full_12
+  - first:
+      213: -7966185917247936633
+    second: Zomved_Full_13
+  - first:
+      213: -1003250075551246794
+    second: Zomved_Full_14
+  - first:
+      213: -1742330780140834111
+    second: Zomved_Full_15
+  - first:
+      213: 641115100016258738
+    second: Zomved_Full_16
+  - first:
+      213: 9119918904784612852
+    second: Zomved_Full_17
+  - first:
+      213: -6572971363928183919
+    second: Zomved_Full_18
+  - first:
+      213: -54320281756704829
+    second: Zomved_Full_19
+  - first:
+      213: -6195704885561957948
+    second: Zomved_Full_20
+  - first:
+      213: -1582845652487660121
+    second: Zomved_Full_21
+  - first:
+      213: -8406355823880076194
+    second: Zomved_Full_22
+  - first:
+      213: -3240590430085789257
+    second: Zomved_Full_23
+  - first:
+      213: 646332054330011385
+    second: Zomved_Full_24
+  - first:
+      213: 1579827434050333323
+    second: Zomved_Full_25
+  - first:
+      213: -329282576523661780
+    second: Zomved_Full_26
+  - first:
+      213: -940158554628201412
+    second: Zomved_Full_27
+  - first:
+      213: -3447483122190599907
+    second: Zomved_Full_28
+  - first:
+      213: -4749501056749381789
+    second: Zomved_Full_29
+  - first:
+      213: -8411583640368122073
+    second: Zomved_Full_30
+  - first:
+      213: 6915613203060896004
+    second: Zomved_Full_31
+  - first:
+      213: -7488934513003063676
+    second: Zomved_Full_32
+  - first:
+      213: -2887633410245409079
+    second: Zomved_Full_33
+  - first:
+      213: -8823846630268228286
+    second: Zomved_Full_34
+  - first:
+      213: -1850302220382493069
+    second: Zomved_Full_35
+  - first:
+      213: -1948365919459478189
+    second: Zomved_Full_36
+  - first:
+      213: -4689334946972235293
+    second: Zomved_Full_37
+  - first:
+      213: -4557581078801133272
+    second: Zomved_Full_38
+  - first:
+      213: -3812877210204432378
+    second: Zomved_Full_39
+  - first:
+      213: 3985421548775014632
+    second: Zomved_Full_40
+  - first:
+      213: -7250619539036552302
+    second: Zomved_Full_41
+  - first:
+      213: -2179567262424428399
+    second: Zomved_Full_42
+  - first:
+      213: 1219437745470916147
+    second: Zomved_Full_43
+  - first:
+      213: 4154766429456727079
+    second: Zomved_Full_44
+  - first:
+      213: -173471618136495101
+    second: Zomved_Full_45
+  - first:
+      213: -6753086510702630604
+    second: Zomved_Full_46
+  - first:
+      213: -4855295860078344158
+    second: Zomved_Full_47
+  - first:
+      213: 7285291187700336894
+    second: Zomved_Full_48
+  - first:
+      213: -8308806868283603019
+    second: Zomved_Full_49
+  - first:
+      213: -8550479711720558460
+    second: Zomved_Full_50
+  - first:
+      213: -1466214840664305281
+    second: Zomved_Full_51
+  - first:
+      213: -4128737005338430445
+    second: Zomved_Full_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zomved_Full_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 527
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1e20370b30924a0800000000000000
+      internalID: -6617754121065537029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 527
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3fe518abe8f9ce0800000000000000
+      internalID: -1396240427776019516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 527
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6505ab1b9d213790800000000000000
+      internalID: -7552204955916630678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 527
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2e7a3234d6363a0800000000000000
+      internalID: -6673370087704501520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 527
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109fb255cbf70a880800000000000000
+      internalID: -8601734841418123007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 527
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbecb14a93c88f440800000000000000
+      internalID: 4969876367997652668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 463
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fa213c1fca18f20800000000000000
+      internalID: 3423207346138164999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 463
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b290c48c99bc170800000000000000
+      internalID: 8199816632106298253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 463
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acd263b38ef1e280800000000000000
+      internalID: -9015645137415250784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_9
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 463
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380433d9f1b178230800000000000000
+      internalID: 3640908646347653251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_10
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 463
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1a6316b63f9d780800000000000000
+      internalID: -8657621166125047304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_11
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 463
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d6581ed7931b60800000000000000
+      internalID: 7715677566762668035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 399
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b1594f634441930800000000000000
+      internalID: 4112987362518440848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_13
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 399
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787a7bb6d1c627190800000000000000
+      internalID: -7966185917247936633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_14
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 399
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63652e92f5db312f0800000000000000
+      internalID: -1003250075551246794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_15
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 399
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2f970036ff1d7e0800000000000000
+      internalID: -1742330780140834111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 399
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2beab9469c2b5e800800000000000000
+      internalID: 641115100016258738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 399
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd6e0cace5709e70800000000000000
+      internalID: 9119918904784612852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 335
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bee3e9e5d18c4a0800000000000000
+      internalID: -6572971363928183919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 335
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfdac5ddf30f3ff0800000000000000
+      internalID: -54320281756704829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 335
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c16dea9b3f640aa0800000000000000
+      internalID: -6195704885561957948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_21
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 335
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad933de34a980ae0800000000000000
+      internalID: -1582845652487660121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_22
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54871ebaef965b80800000000000000
+      internalID: -8406355823880076194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_23
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 335
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9c4385c2c1703d0800000000000000
+      internalID: -3240590430085789257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 271
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fee949349b38f800800000000000000
+      internalID: 646332054330011385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 271
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aacf45eacace510800000000000000
+      internalID: 1579827434050333323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_26
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 271
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ee493cd372e6bf0800000000000000
+      internalID: -329282576523661780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 271
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3467d696c2e3f2f0800000000000000
+      internalID: -940158554628201412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 271
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19bcacad541820d0800000000000000
+      internalID: -3447483122190599907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_29
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 271
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3675c1ce3f1661eb0800000000000000
+      internalID: -4749501056749381789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_30
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 207
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727fe5dde3d044b80800000000000000
+      internalID: -8411583640368122073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_31
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 207
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4013274519139ff50800000000000000
+      internalID: 6915613203060896004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_32
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 207
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4861a4e0db5f11890800000000000000
+      internalID: -7488934513003063676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_33
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 207
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6c5c476b01de7d0800000000000000
+      internalID: -2887633410245409079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_34
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 207
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24da5529d366b8580800000000000000
+      internalID: -8823846630268228286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_35
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 207
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3762cf21fe76256e0800000000000000
+      internalID: -1850302220382493069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_36
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 143
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355f326e48306f4e0800000000000000
+      internalID: -1948365919459478189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_37
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 143
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e905ecf5b22ceeb0800000000000000
+      internalID: -4689334946972235293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_38
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 143
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821540be72830c0c0800000000000000
+      internalID: -4557581078801133272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_39
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 143
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6081599f060f51bc0800000000000000
+      internalID: -3812877210204432378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_40
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 143
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e00cee68cf0f4730800000000000000
+      internalID: 3985421548775014632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_41
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 165
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2934836d1ff906b90800000000000000
+      internalID: -7250619539036552302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_42
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 143
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1901f176f1f90c1e0800000000000000
+      internalID: -2179567262424428399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_43
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 81
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3364f7c2b205ce010800000000000000
+      internalID: 1219437745470916147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_44
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 79
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c7c700e02b8a930800000000000000
+      internalID: 4154766429456727079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_45
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 79
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cac5e7b74b79df0800000000000000
+      internalID: -173471618136495101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_46
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 79
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439661019973842a0800000000000000
+      internalID: -6753086510702630604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_47
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 79
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2280b94c3268e9cb0800000000000000
+      internalID: -4855295860078344158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_48
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 79
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef889207cbd8a1560800000000000000
+      internalID: 7285291187700336894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_49
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 15
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b741acdc2031bc80800000000000000
+      internalID: -8308806868283603019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_50
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 15
+        width: 55
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48036bb2108965980800000000000000
+      internalID: -8550479711720558460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_51
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 15
+        width: 54
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f715cc9ee55f6abe0800000000000000
+      internalID: -1466214840664305281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomved_Full_52
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 15
+        width: 56
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314fac19197c3b6c0800000000000000
+      internalID: -4128737005338430445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zomved_Full_0: -6617754121065537029
+      Zomved_Full_1: -1396240427776019516
+      Zomved_Full_10: -8657621166125047304
+      Zomved_Full_11: 7715677566762668035
+      Zomved_Full_12: 4112987362518440848
+      Zomved_Full_13: -7966185917247936633
+      Zomved_Full_14: -1003250075551246794
+      Zomved_Full_15: -1742330780140834111
+      Zomved_Full_16: 641115100016258738
+      Zomved_Full_17: 9119918904784612852
+      Zomved_Full_18: -6572971363928183919
+      Zomved_Full_19: -54320281756704829
+      Zomved_Full_2: -7552204955916630678
+      Zomved_Full_20: -6195704885561957948
+      Zomved_Full_21: -1582845652487660121
+      Zomved_Full_22: -8406355823880076194
+      Zomved_Full_23: -3240590430085789257
+      Zomved_Full_24: 646332054330011385
+      Zomved_Full_25: 1579827434050333323
+      Zomved_Full_26: -329282576523661780
+      Zomved_Full_27: -940158554628201412
+      Zomved_Full_28: -3447483122190599907
+      Zomved_Full_29: -4749501056749381789
+      Zomved_Full_3: -6673370087704501520
+      Zomved_Full_30: -8411583640368122073
+      Zomved_Full_31: 6915613203060896004
+      Zomved_Full_32: -7488934513003063676
+      Zomved_Full_33: -2887633410245409079
+      Zomved_Full_34: -8823846630268228286
+      Zomved_Full_35: -1850302220382493069
+      Zomved_Full_36: -1948365919459478189
+      Zomved_Full_37: -4689334946972235293
+      Zomved_Full_38: -4557581078801133272
+      Zomved_Full_39: -3812877210204432378
+      Zomved_Full_4: -8601734841418123007
+      Zomved_Full_40: 3985421548775014632
+      Zomved_Full_41: -7250619539036552302
+      Zomved_Full_42: -2179567262424428399
+      Zomved_Full_43: 1219437745470916147
+      Zomved_Full_44: 4154766429456727079
+      Zomved_Full_45: -173471618136495101
+      Zomved_Full_46: -6753086510702630604
+      Zomved_Full_47: -4855295860078344158
+      Zomved_Full_48: 7285291187700336894
+      Zomved_Full_49: -8308806868283603019
+      Zomved_Full_5: 4969876367997652668
+      Zomved_Full_50: -8550479711720558460
+      Zomved_Full_51: -1466214840664305281
+      Zomved_Full_52: -4128737005338430445
+      Zomved_Full_6: 3423207346138164999
+      Zomved_Full_7: 8199816632106298253
+      Zomved_Full_8: -9015645137415250784
+      Zomved_Full_9: 3640908646347653251
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

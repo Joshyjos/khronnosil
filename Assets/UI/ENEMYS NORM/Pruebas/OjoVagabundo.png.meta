@@ -1,0 +1,1408 @@
+fileFormatVersion: 2
+guid: 105842d57b2b61844a901ae6202525ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1008599813725456779
+    second: OjoVagabundo_0
+  - first:
+      213: -449738136961670436
+    second: OjoVagabundo_1
+  - first:
+      213: 1825917418141903992
+    second: OjoVagabundo_2
+  - first:
+      213: -7443920744771005367
+    second: OjoVagabundo_3
+  - first:
+      213: -354904507783001205
+    second: OjoVagabundo_4
+  - first:
+      213: -1230538452454816545
+    second: OjoVagabundo_5
+  - first:
+      213: -3038719106975649065
+    second: OjoVagabundo_6
+  - first:
+      213: -4066859415059432241
+    second: OjoVagabundo_7
+  - first:
+      213: 7531424848864356871
+    second: OjoVagabundo_8
+  - first:
+      213: 6415636507546158502
+    second: OjoVagabundo_9
+  - first:
+      213: 2805707282772664877
+    second: OjoVagabundo_10
+  - first:
+      213: -2376216374458823652
+    second: OjoVagabundo_11
+  - first:
+      213: 7682264635851429887
+    second: OjoVagabundo_12
+  - first:
+      213: -6147757962655396429
+    second: OjoVagabundo_13
+  - first:
+      213: 8437309512626272907
+    second: OjoVagabundo_14
+  - first:
+      213: -2878171667788013168
+    second: OjoVagabundo_15
+  - first:
+      213: 629878235992512544
+    second: OjoVagabundo_16
+  - first:
+      213: -8426083202946495925
+    second: OjoVagabundo_17
+  - first:
+      213: 1233025686008420030
+    second: OjoVagabundo_18
+  - first:
+      213: -2713301349041256129
+    second: OjoVagabundo_19
+  - first:
+      213: 2293447727472910646
+    second: OjoVagabundo_20
+  - first:
+      213: -2441382317519352530
+    second: OjoVagabundo_21
+  - first:
+      213: 6282181690561678444
+    second: OjoVagabundo_22
+  - first:
+      213: 5248181668600753458
+    second: OjoVagabundo_23
+  - first:
+      213: -4999314885486504725
+    second: OjoVagabundo_24
+  - first:
+      213: -2924027982115025984
+    second: OjoVagabundo_25
+  - first:
+      213: 4498394223561248192
+    second: OjoVagabundo_26
+  - first:
+      213: -3680586180459514537
+    second: OjoVagabundo_27
+  - first:
+      213: -662672102929723827
+    second: OjoVagabundo_28
+  - first:
+      213: -1490757322744546670
+    second: OjoVagabundo_29
+  - first:
+      213: 997702209509544537
+    second: OjoVagabundo_30
+  - first:
+      213: 4151580183468011969
+    second: OjoVagabundo_31
+  - first:
+      213: -5461422526365120786
+    second: OjoVagabundo_32
+  - first:
+      213: -2138025457124365304
+    second: OjoVagabundo_33
+  - first:
+      213: 2015646205499550496
+    second: OjoVagabundo_34
+  - first:
+      213: 3594875059182397744
+    second: OjoVagabundo_35
+  - first:
+      213: 7085361134953264486
+    second: OjoVagabundo_36
+  - first:
+      213: 2578820179548003749
+    second: OjoVagabundo_37
+  - first:
+      213: -2971350623463914270
+    second: OjoVagabundo_38
+  - first:
+      213: 4749113412815710561
+    second: OjoVagabundo_39
+  - first:
+      213: 2915692964567632181
+    second: OjoVagabundo_40
+  - first:
+      213: 8301821514780286820
+    second: OjoVagabundo_41
+  - first:
+      213: 8888750853311052764
+    second: OjoVagabundo_42
+  - first:
+      213: 6911864802692769750
+    second: OjoVagabundo_43
+  - first:
+      213: -606653551497844073
+    second: OjoVagabundo_44
+  - first:
+      213: -3038165903159894964
+    second: OjoVagabundo_45
+  - first:
+      213: 1190806808141043509
+    second: OjoVagabundo_46
+  - first:
+      213: 4379672454655787701
+    second: OjoVagabundo_47
+  - first:
+      213: 4443166298908855527
+    second: OjoVagabundo_48
+  - first:
+      213: 4531567833854847938
+    second: OjoVagabundo_49
+  - first:
+      213: -8940910357907619490
+    second: OjoVagabundo_50
+  - first:
+      213: -6623983381256859654
+    second: OjoVagabundo_51
+  - first:
+      213: 2730962078642347206
+    second: OjoVagabundo_52
+  - first:
+      213: -8165944759412858222
+    second: OjoVagabundo_53
+  - first:
+      213: 8190901448137968097
+    second: OjoVagabundo_54
+  - first:
+      213: -4818240709883185448
+    second: OjoVagabundo_55
+  - first:
+      213: -8734275404185745122
+    second: OjoVagabundo_56
+  - first:
+      213: -7017905556017817451
+    second: OjoVagabundo_57
+  - first:
+      213: 8668042454871777251
+    second: OjoVagabundo_58
+  - first:
+      213: -3012105822877644053
+    second: OjoVagabundo_59
+  - first:
+      213: -3458661953969005128
+    second: OjoVagabundo_60
+  - first:
+      213: -6462670994740422222
+    second: OjoVagabundo_61
+  - first:
+      213: -3356466429591924894
+    second: OjoVagabundo_62
+  - first:
+      213: -4751588073016682081
+    second: OjoVagabundo_63
+  - first:
+      213: 1820977378829734912
+    second: OjoVagabundo_64
+  - first:
+      213: -8049177458231182258
+    second: OjoVagabundo_65
+  - first:
+      213: 8819612163870162360
+    second: OjoVagabundo_66
+  - first:
+      213: -2016872619960095554
+    second: OjoVagabundo_67
+  - first:
+      213: -3677821053817533923
+    second: OjoVagabundo_68
+  - first:
+      213: -9199110550816286862
+    second: OjoVagabundo_69
+  - first:
+      213: -5737902736273072474
+    second: OjoVagabundo_70
+  - first:
+      213: 7665434625832153852
+    second: OjoVagabundo_71
+  - first:
+      213: -3320295352283006337
+    second: OjoVagabundo_72
+  - first:
+      213: 2657834013765888126
+    second: OjoVagabundo_73
+  - first:
+      213: 8123597930424226014
+    second: OjoVagabundo_74
+  - first:
+      213: -4986563379862578040
+    second: OjoVagabundo_75
+  - first:
+      213: -500705011456568384
+    second: OjoVagabundo_76
+  - first:
+      213: -1223484516325934279
+    second: OjoVagabundo_77
+  - first:
+      213: -6611071857624210887
+    second: OjoVagabundo_78
+  - first:
+      213: -8546303844549673876
+    second: OjoVagabundo_79
+  - first:
+      213: -964072765060917403
+    second: OjoVagabundo_80
+  - first:
+      213: -616214770546499244
+    second: OjoVagabundo_81
+  - first:
+      213: 7042340037808931975
+    second: OjoVagabundo_82
+  - first:
+      213: -2793077440316387398
+    second: OjoVagabundo_83
+  - first:
+      213: 2781019010573188352
+    second: OjoVagabundo_84
+  - first:
+      213: -6886406688446874872
+    second: OjoVagabundo_85
+  - first:
+      213: 1872484887258295726
+    second: OjoVagabundo_86
+  - first:
+      213: -7280218847225801951
+    second: OjoVagabundo_87
+  - first:
+      213: 7440778610274925911
+    second: OjoVagabundo_88
+  - first:
+      213: -4827920645306020391
+    second: OjoVagabundo_89
+  - first:
+      213: -3071710331202957110
+    second: OjoVagabundo_90
+  - first:
+      213: 3340999168663879591
+    second: OjoVagabundo_91
+  - first:
+      213: -1354532469227986574
+    second: OjoVagabundo_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OjoVagabundo_0
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 4
+        width: 101
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5767e5e20dbb002f0800000000000000
+      internalID: -1008599813725456779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 392
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c4ae21ccbf50fd0800000000000000
+      internalID: -2376216374458823652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_12
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 384
+        width: 41
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff75872ebf2ec9a60800000000000000
+      internalID: 7682264635851429887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 391
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd88d684b6ceaaa0800000000000000
+      internalID: -6147757962655396429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_14
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 393
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8afc188c48571570800000000000000
+      internalID: 8437309512626272907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_15
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 392
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091e6ea0e1eae08d0800000000000000
+      internalID: -2878171667788013168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_16
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 391
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028551c1be6cdb800800000000000000
+      internalID: 629878235992512544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_17
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 393
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a0d7068f9801b80800000000000000
+      internalID: -8426083202946495925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_18
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 391
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6d67d14569c1110800000000000000
+      internalID: 1233025686008420030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_19
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 393
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39cec97cca685ad0800000000000000
+      internalID: -2713301349041256129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_20
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 393
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63123f29e86f3df10800000000000000
+      internalID: 2293447727472910646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 297
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dc65b97b77e1ed0800000000000000
+      internalID: -2441382317519352530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_27
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 292
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755bf749e5eebecc0800000000000000
+      internalID: -3680586180459514537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_28
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 293
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e005ebb37bdc6f0800000000000000
+      internalID: -662672102929723827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_29
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 293
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29abf730d14cf4be0800000000000000
+      internalID: -1490757322744546670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_30
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 297
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952507d9fdc88dd00800000000000000
+      internalID: 997702209509544537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_31
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 287
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1792c4e206d9930800000000000000
+      internalID: 4151580183468011969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_32
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 294
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6c0bbe5212534b0800000000000000
+      internalID: -5461422526365120786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_33
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 302
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c2c5bac253452e0800000000000000
+      internalID: -2138025457124365304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_34
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 299
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b2aa76b8309fb10800000000000000
+      internalID: 2015646205499550496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_36
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 296
+        width: 43
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6657f329962445260800000000000000
+      internalID: 7085361134953264486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_41
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 193
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f9c29ceaef53370800000000000000
+      internalID: 8301821514780286820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_48
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 189
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec037c353c49ad30800000000000000
+      internalID: 4443166298908855527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_49
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 194
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb21848fec53ee30800000000000000
+      internalID: 4531567833854847938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_50
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 194
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514e4486618be380800000000000000
+      internalID: -8940910357907619490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_51
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 194
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff081ac532e214a0800000000000000
+      internalID: -6623983381256859654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_52
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 193
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc1a809a8356e520800000000000000
+      internalID: 2730962078642347206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_54
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 192
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e90f76487deba170800000000000000
+      internalID: 8190901448137968097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_55
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 192
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6361d3a9b222db0800000000000000
+      internalID: -4818240709883185448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_56
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 187
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19c31bcbce99c680800000000000000
+      internalID: -8734275404185745122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_57
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 193
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598515a44146b9e90800000000000000
+      internalID: -7017905556017817451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 88
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9d64298faff46a0800000000000000
+      internalID: -6462670994740422222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_62
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 88
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f46abc09f6b61d0800000000000000
+      internalID: -3356466429591924894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_63
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 83
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f999bd492d7fe0eb0800000000000000
+      internalID: -4751588073016682081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_65
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 79
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c7c048fb39b4090800000000000000
+      internalID: -8049177458231182258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_67
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 72
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc211ab901a204e0800000000000000
+      internalID: -2016872619960095554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_68
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 73
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ac0cbcc31c5fcc0800000000000000
+      internalID: -3677821053817533923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_69
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2771c0961b1365080800000000000000
+      internalID: -9199110550816286862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_70
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae93b0bcdfde50b0800000000000000
+      internalID: -5737902736273072474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OjoVagabundo_71
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf274b1dd28116a60800000000000000
+      internalID: 7665434625832153852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18721cecec27e1845bd2705dbe186718
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OjoVagabundo_0: -1008599813725456779
+      OjoVagabundo_1: -449738136961670436
+      OjoVagabundo_10: 2805707282772664877
+      OjoVagabundo_11: -2376216374458823652
+      OjoVagabundo_12: 7682264635851429887
+      OjoVagabundo_13: -6147757962655396429
+      OjoVagabundo_14: 8437309512626272907
+      OjoVagabundo_15: -2878171667788013168
+      OjoVagabundo_16: 629878235992512544
+      OjoVagabundo_17: -8426083202946495925
+      OjoVagabundo_18: 1233025686008420030
+      OjoVagabundo_19: -2713301349041256129
+      OjoVagabundo_2: 1825917418141903992
+      OjoVagabundo_20: 2293447727472910646
+      OjoVagabundo_21: -2441382317519352530
+      OjoVagabundo_22: 6282181690561678444
+      OjoVagabundo_23: 5248181668600753458
+      OjoVagabundo_24: -4999314885486504725
+      OjoVagabundo_25: -2924027982115025984
+      OjoVagabundo_26: 4498394223561248192
+      OjoVagabundo_27: -3680586180459514537
+      OjoVagabundo_28: -662672102929723827
+      OjoVagabundo_29: -1490757322744546670
+      OjoVagabundo_3: -7443920744771005367
+      OjoVagabundo_30: 997702209509544537
+      OjoVagabundo_31: 4151580183468011969
+      OjoVagabundo_32: -5461422526365120786
+      OjoVagabundo_33: -2138025457124365304
+      OjoVagabundo_34: 2015646205499550496
+      OjoVagabundo_35: 3594875059182397744
+      OjoVagabundo_36: 7085361134953264486
+      OjoVagabundo_37: 2578820179548003749
+      OjoVagabundo_38: -2971350623463914270
+      OjoVagabundo_39: 4749113412815710561
+      OjoVagabundo_4: -354904507783001205
+      OjoVagabundo_40: 2915692964567632181
+      OjoVagabundo_41: 8301821514780286820
+      OjoVagabundo_42: 8888750853311052764
+      OjoVagabundo_43: 6911864802692769750
+      OjoVagabundo_44: -606653551497844073
+      OjoVagabundo_45: -3038165903159894964
+      OjoVagabundo_46: 1190806808141043509
+      OjoVagabundo_47: 4379672454655787701
+      OjoVagabundo_48: 4443166298908855527
+      OjoVagabundo_49: 4531567833854847938
+      OjoVagabundo_5: -1230538452454816545
+      OjoVagabundo_50: -8940910357907619490
+      OjoVagabundo_51: -6623983381256859654
+      OjoVagabundo_52: 2730962078642347206
+      OjoVagabundo_53: -8165944759412858222
+      OjoVagabundo_54: 8190901448137968097
+      OjoVagabundo_55: -4818240709883185448
+      OjoVagabundo_56: -8734275404185745122
+      OjoVagabundo_57: -7017905556017817451
+      OjoVagabundo_58: 8668042454871777251
+      OjoVagabundo_59: -3012105822877644053
+      OjoVagabundo_6: -3038719106975649065
+      OjoVagabundo_60: -3458661953969005128
+      OjoVagabundo_61: -6462670994740422222
+      OjoVagabundo_62: -3356466429591924894
+      OjoVagabundo_63: -4751588073016682081
+      OjoVagabundo_64: 1820977378829734912
+      OjoVagabundo_65: -8049177458231182258
+      OjoVagabundo_66: 8819612163870162360
+      OjoVagabundo_67: -2016872619960095554
+      OjoVagabundo_68: -3677821053817533923
+      OjoVagabundo_69: -9199110550816286862
+      OjoVagabundo_7: -4066859415059432241
+      OjoVagabundo_70: -5737902736273072474
+      OjoVagabundo_71: 7665434625832153852
+      OjoVagabundo_72: -3320295352283006337
+      OjoVagabundo_73: 2657834013765888126
+      OjoVagabundo_74: 8123597930424226014
+      OjoVagabundo_75: -4986563379862578040
+      OjoVagabundo_76: -500705011456568384
+      OjoVagabundo_77: -1223484516325934279
+      OjoVagabundo_78: -6611071857624210887
+      OjoVagabundo_79: -8546303844549673876
+      OjoVagabundo_8: 7531424848864356871
+      OjoVagabundo_80: -964072765060917403
+      OjoVagabundo_81: -616214770546499244
+      OjoVagabundo_82: 7042340037808931975
+      OjoVagabundo_83: -2793077440316387398
+      OjoVagabundo_84: 2781019010573188352
+      OjoVagabundo_85: -6886406688446874872
+      OjoVagabundo_86: 1872484887258295726
+      OjoVagabundo_87: -7280218847225801951
+      OjoVagabundo_88: 7440778610274925911
+      OjoVagabundo_89: -4827920645306020391
+      OjoVagabundo_9: 6415636507546158502
+      OjoVagabundo_90: -3071710331202957110
+      OjoVagabundo_91: 3340999168663879591
+      OjoVagabundo_92: -1354532469227986574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1898 @@
+fileFormatVersion: 2
+guid: 0be8c193f27e3db4180a3a84f4a40e2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5891016325827444326
+    second: Bones_Gladiator_Full_0
+  - first:
+      213: -4676483880257046844
+    second: Bones_Gladiator_Full_1
+  - first:
+      213: 4366303226688281845
+    second: Bones_Gladiator_Full_2
+  - first:
+      213: -5483770498219069184
+    second: Bones_Gladiator_Full_3
+  - first:
+      213: -1295687140701651680
+    second: Bones_Gladiator_Full_4
+  - first:
+      213: 8654586232788100058
+    second: Bones_Gladiator_Full_5
+  - first:
+      213: 6147926706775756838
+    second: Bones_Gladiator_Full_6
+  - first:
+      213: -1411043180111099487
+    second: Bones_Gladiator_Full_7
+  - first:
+      213: 6223156438899404368
+    second: Bones_Gladiator_Full_8
+  - first:
+      213: -6611091299879169819
+    second: Bones_Gladiator_Full_9
+  - first:
+      213: 8745895347690554025
+    second: Bones_Gladiator_Full_10
+  - first:
+      213: -4791024742672133099
+    second: Bones_Gladiator_Full_11
+  - first:
+      213: -2888960475904060816
+    second: Bones_Gladiator_Full_12
+  - first:
+      213: 8799094221480570588
+    second: Bones_Gladiator_Full_13
+  - first:
+      213: -8077476886696666516
+    second: Bones_Gladiator_Full_14
+  - first:
+      213: -8275218573356095798
+    second: Bones_Gladiator_Full_15
+  - first:
+      213: -851812529192216504
+    second: Bones_Gladiator_Full_16
+  - first:
+      213: -304033878733461825
+    second: Bones_Gladiator_Full_17
+  - first:
+      213: -2592740146421792839
+    second: Bones_Gladiator_Full_18
+  - first:
+      213: 46017741150721820
+    second: Bones_Gladiator_Full_19
+  - first:
+      213: 2029850768005694978
+    second: Bones_Gladiator_Full_20
+  - first:
+      213: 77371443438909639
+    second: Bones_Gladiator_Full_21
+  - first:
+      213: -6570238637048417908
+    second: Bones_Gladiator_Full_22
+  - first:
+      213: -7267812548886396689
+    second: Bones_Gladiator_Full_23
+  - first:
+      213: 4026767575974217017
+    second: Bones_Gladiator_Full_24
+  - first:
+      213: -3109345480575067264
+    second: Bones_Gladiator_Full_25
+  - first:
+      213: -2179312146890985649
+    second: Bones_Gladiator_Full_26
+  - first:
+      213: 2663555289297726966
+    second: Bones_Gladiator_Full_27
+  - first:
+      213: 5386446743452613914
+    second: Bones_Gladiator_Full_28
+  - first:
+      213: -6891463643267950005
+    second: Bones_Gladiator_Full_29
+  - first:
+      213: -8049956739451404478
+    second: Bones_Gladiator_Full_30
+  - first:
+      213: -8555126781217556190
+    second: Bones_Gladiator_Full_31
+  - first:
+      213: -4844949742349051175
+    second: Bones_Gladiator_Full_32
+  - first:
+      213: 8746064066909213630
+    second: Bones_Gladiator_Full_33
+  - first:
+      213: 6107159330712456363
+    second: Bones_Gladiator_Full_34
+  - first:
+      213: 4766794967961809828
+    second: Bones_Gladiator_Full_35
+  - first:
+      213: -7735784407374510834
+    second: Bones_Gladiator_Full_36
+  - first:
+      213: -6648947846331604008
+    second: Bones_Gladiator_Full_37
+  - first:
+      213: 7032115474383999434
+    second: Bones_Gladiator_Full_38
+  - first:
+      213: 3629626871876287993
+    second: Bones_Gladiator_Full_39
+  - first:
+      213: 6243735652624089448
+    second: Bones_Gladiator_Full_40
+  - first:
+      213: -7573447654031177848
+    second: Bones_Gladiator_Full_41
+  - first:
+      213: -2616936243049769612
+    second: Bones_Gladiator_Full_42
+  - first:
+      213: 6075118937763824066
+    second: Bones_Gladiator_Full_43
+  - first:
+      213: 6920321809718683754
+    second: Bones_Gladiator_Full_44
+  - first:
+      213: -7780141713907495902
+    second: Bones_Gladiator_Full_45
+  - first:
+      213: -5428837151800243726
+    second: Bones_Gladiator_Full_46
+  - first:
+      213: -18233706497238244
+    second: Bones_Gladiator_Full_47
+  - first:
+      213: -6097443344984325307
+    second: Bones_Gladiator_Full_48
+  - first:
+      213: 7533080294288152961
+    second: Bones_Gladiator_Full_49
+  - first:
+      213: 5538756625018980664
+    second: Bones_Gladiator_Full_50
+  - first:
+      213: 6002600808468886078
+    second: Bones_Gladiator_Full_51
+  - first:
+      213: -8652945541214055473
+    second: Bones_Gladiator_Full_52
+  - first:
+      213: -1743139726348044801
+    second: Bones_Gladiator_Full_53
+  - first:
+      213: -3219791395891105439
+    second: Bones_Gladiator_Full_54
+  - first:
+      213: -1812386903099569335
+    second: Bones_Gladiator_Full_55
+  - first:
+      213: 8413160920324317548
+    second: Bones_Gladiator_Full_56
+  - first:
+      213: 5244923452883848019
+    second: Bones_Gladiator_Full_57
+  - first:
+      213: -4662433257566992918
+    second: Bones_Gladiator_Full_58
+  - first:
+      213: -7491972474540393937
+    second: Bones_Gladiator_Full_59
+  - first:
+      213: 7722985061657822734
+    second: Bones_Gladiator_Full_60
+  - first:
+      213: -7958600192258858637
+    second: Bones_Gladiator_Full_61
+  - first:
+      213: -9082087809870795949
+    second: Bones_Gladiator_Full_62
+  - first:
+      213: 4384790715793678745
+    second: Bones_Gladiator_Full_63
+  - first:
+      213: 143822002097294852
+    second: Bones_Gladiator_Full_64
+  - first:
+      213: -5424525821970092725
+    second: Bones_Gladiator_Full_65
+  - first:
+      213: -7393316760128971852
+    second: Bones_Gladiator_Full_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 319
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9147051dd7ee3ea0800000000000000
+      internalID: -5891016325827444326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 319
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6307f10bac91fb0800000000000000
+      internalID: -4676483880257046844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_2
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 319
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc9568a6a9389c30800000000000000
+      internalID: 4366303226688281845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_3
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 319
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001b2ef39cbb5e3b0800000000000000
+      internalID: -5483770498219069184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_4
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 319
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02dbf6e096bc40ee0800000000000000
+      internalID: -1295687140701651680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_5
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 319
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3225323544b1870800000000000000
+      internalID: 8654586232788100058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 319
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620918644c2d15550800000000000000
+      internalID: 6147926706775756838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 255
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a98db624b7fa6ce0800000000000000
+      internalID: -1411043180111099487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 255
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ea84a3fc71d5650800000000000000
+      internalID: 6223156438899404368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 255
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0d6056d7fa044a0800000000000000
+      internalID: -6611091299879169819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 255
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a246d12b79af5970800000000000000
+      internalID: 8745895347690554025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_11
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 255
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5149be6616cd28db0800000000000000
+      internalID: -4791024742672133099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 255
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0725897e0c958e7d0800000000000000
+      internalID: -2888960475904060816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 255
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeaa882399ac1a70800000000000000
+      internalID: 8799094221480570588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 191
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a540f519907ef80800000000000000
+      internalID: -8077476886696666516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_15
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 191
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac625603d84882d80800000000000000
+      internalID: -8275218573356095798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_16
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 191
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848554e8401cd24f0800000000000000
+      internalID: -851812529192216504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_17
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 191
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb668625ccad7cbf0800000000000000
+      internalID: -304033878733461825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_18
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 191
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf72a1e29cb40cd0800000000000000
+      internalID: -2592740146421792839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_19
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 191
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1797aa44ec73a000800000000000000
+      internalID: 46017741150721820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 191
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2068806d48a7b2c10800000000000000
+      internalID: 2029850768005694978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_21
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 127
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c87fe9fae0e21100800000000000000
+      internalID: 77371443438909639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_22
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 127
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81be2d25c2d1d4a0800000000000000
+      internalID: -6570238637048417908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_23
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 127
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe000894efa832b90800000000000000
+      internalID: -7267812548886396689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_24
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 127
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935010f86c3f1e730800000000000000
+      internalID: 4026767575974217017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_25
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 127
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b5b5a62c269d4d0800000000000000
+      internalID: -3109345480575067264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_26
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 127
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f6edd162781c1e0800000000000000
+      internalID: -2179312146890985649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_27
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 127
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd243a6c69d6f420800000000000000
+      internalID: 2663555289297726966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_28
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 63
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d7d0946c080ca40800000000000000
+      internalID: 5386446743452613914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_29
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 63
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a9e78345a9c50a0800000000000000
+      internalID: -6891463643267950005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_30
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 63
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fbcb7fefec84090800000000000000
+      internalID: -8049956739451404478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_31
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 81
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229b81df485164980800000000000000
+      internalID: -8555126781217556190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_32
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 75
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da1aa401e743ccb0800000000000000
+      internalID: -4844949742349051175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_33
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 82
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb39ee22ee2406970800000000000000
+      internalID: 8746064066909213630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_34
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 91
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac04dddd0df0c450800000000000000
+      internalID: 6107159330712456363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_35
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3bb7e84ce072240800000000000000
+      internalID: 4766794967961809828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_36
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 82
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05cf634119f4a490800000000000000
+      internalID: -7735784407374510834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_37
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 87
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d36e4159213ab3a0800000000000000
+      internalID: -6648947846331604008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_38
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 87
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac19f2624c7179160800000000000000
+      internalID: 7032115474383999434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_39
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 71
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdf56dc8660f5230800000000000000
+      internalID: 3629626871876287993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_40
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 76
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861c91ece7436a650800000000000000
+      internalID: 6243735652624089448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_41
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 66
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887c4780c75b5e690800000000000000
+      internalID: -7573447654031177848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_42
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 74
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4755c212a56ceabd0800000000000000
+      internalID: -2616936243049769612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_43
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 65
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c149ad8c782f4450800000000000000
+      internalID: 6075118937763824066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_44
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68abaf350ce90060800000000000000
+      internalID: 6920321809718683754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_45
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 63
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c48580552670490800000000000000
+      internalID: -7780141713907495902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_46
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 77
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9c087af55e8a4b0800000000000000
+      internalID: -5428837151800243726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_47
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 63
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b1b416a883fbff0800000000000000
+      internalID: -18233706497238244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_48
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 65
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543c3285597816ba0800000000000000
+      internalID: -6097443344984325307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_49
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1895a8d9d90ea8860800000000000000
+      internalID: 7533080294288152961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_50
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839099b0ecd9ddc40800000000000000
+      internalID: 5538756625018980664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_51
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 63
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32b245d1a58d4350800000000000000
+      internalID: 6002600808468886078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_52
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 63
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3d22320ef8ae780800000000000000
+      internalID: -8652945541214055473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_53
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 63
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5372987af1fc7e0800000000000000
+      internalID: -1743139726348044801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_54
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 63
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1613d0dd8c00153d0800000000000000
+      internalID: -3219791395891105439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_55
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b0e2dc6bb19d6e0800000000000000
+      internalID: -1812386903099569335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_56
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61212e384d81c470800000000000000
+      internalID: 8413160920324317548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_57
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bc1437716b9c840800000000000000
+      internalID: 5244923452883848019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_58
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae580c5a7a5bb4fb0800000000000000
+      internalID: -4662433257566992918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_59
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2af3048aba270890800000000000000
+      internalID: -7491972474540393937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_60
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 0
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0643c5defd8d2b60800000000000000
+      internalID: 7722985061657822734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_61
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3712e07aa4f5d8190800000000000000
+      internalID: -7958600192258858637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_62
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 21
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35beeb18141f5f180800000000000000
+      internalID: -9082087809870795949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_63
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9912055ace7e9dc30800000000000000
+      internalID: 4384790715793678745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_64
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e05e15955fef100800000000000000
+      internalID: 143822002097294852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_65
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 32
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4de98a518638b4b0800000000000000
+      internalID: -5424525821970092725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Gladiator_Full_66
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 76
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb12900499a56990800000000000000
+      internalID: -7393316760128971852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_Gladiator_Full_0: -5891016325827444326
+      Bones_Gladiator_Full_1: -4676483880257046844
+      Bones_Gladiator_Full_10: 8745895347690554025
+      Bones_Gladiator_Full_11: -4791024742672133099
+      Bones_Gladiator_Full_12: -2888960475904060816
+      Bones_Gladiator_Full_13: 8799094221480570588
+      Bones_Gladiator_Full_14: -8077476886696666516
+      Bones_Gladiator_Full_15: -8275218573356095798
+      Bones_Gladiator_Full_16: -851812529192216504
+      Bones_Gladiator_Full_17: -304033878733461825
+      Bones_Gladiator_Full_18: -2592740146421792839
+      Bones_Gladiator_Full_19: 46017741150721820
+      Bones_Gladiator_Full_2: 4366303226688281845
+      Bones_Gladiator_Full_20: 2029850768005694978
+      Bones_Gladiator_Full_21: 77371443438909639
+      Bones_Gladiator_Full_22: -6570238637048417908
+      Bones_Gladiator_Full_23: -7267812548886396689
+      Bones_Gladiator_Full_24: 4026767575974217017
+      Bones_Gladiator_Full_25: -3109345480575067264
+      Bones_Gladiator_Full_26: -2179312146890985649
+      Bones_Gladiator_Full_27: 2663555289297726966
+      Bones_Gladiator_Full_28: 5386446743452613914
+      Bones_Gladiator_Full_29: -6891463643267950005
+      Bones_Gladiator_Full_3: -5483770498219069184
+      Bones_Gladiator_Full_30: -8049956739451404478
+      Bones_Gladiator_Full_31: -8555126781217556190
+      Bones_Gladiator_Full_32: -4844949742349051175
+      Bones_Gladiator_Full_33: 8746064066909213630
+      Bones_Gladiator_Full_34: 6107159330712456363
+      Bones_Gladiator_Full_35: 4766794967961809828
+      Bones_Gladiator_Full_36: -7735784407374510834
+      Bones_Gladiator_Full_37: -6648947846331604008
+      Bones_Gladiator_Full_38: 7032115474383999434
+      Bones_Gladiator_Full_39: 3629626871876287993
+      Bones_Gladiator_Full_4: -1295687140701651680
+      Bones_Gladiator_Full_40: 6243735652624089448
+      Bones_Gladiator_Full_41: -7573447654031177848
+      Bones_Gladiator_Full_42: -2616936243049769612
+      Bones_Gladiator_Full_43: 6075118937763824066
+      Bones_Gladiator_Full_44: 6920321809718683754
+      Bones_Gladiator_Full_45: -7780141713907495902
+      Bones_Gladiator_Full_46: -5428837151800243726
+      Bones_Gladiator_Full_47: -18233706497238244
+      Bones_Gladiator_Full_48: -6097443344984325307
+      Bones_Gladiator_Full_49: 7533080294288152961
+      Bones_Gladiator_Full_5: 8654586232788100058
+      Bones_Gladiator_Full_50: 5538756625018980664
+      Bones_Gladiator_Full_51: 6002600808468886078
+      Bones_Gladiator_Full_52: -8652945541214055473
+      Bones_Gladiator_Full_53: -1743139726348044801
+      Bones_Gladiator_Full_54: -3219791395891105439
+      Bones_Gladiator_Full_55: -1812386903099569335
+      Bones_Gladiator_Full_56: 8413160920324317548
+      Bones_Gladiator_Full_57: 5244923452883848019
+      Bones_Gladiator_Full_58: -4662433257566992918
+      Bones_Gladiator_Full_59: -7491972474540393937
+      Bones_Gladiator_Full_6: 6147926706775756838
+      Bones_Gladiator_Full_60: 7722985061657822734
+      Bones_Gladiator_Full_61: -7958600192258858637
+      Bones_Gladiator_Full_62: -9082087809870795949
+      Bones_Gladiator_Full_63: 4384790715793678745
+      Bones_Gladiator_Full_64: 143822002097294852
+      Bones_Gladiator_Full_65: -5424525821970092725
+      Bones_Gladiator_Full_66: -7393316760128971852
+      Bones_Gladiator_Full_7: -1411043180111099487
+      Bones_Gladiator_Full_8: 6223156438899404368
+      Bones_Gladiator_Full_9: -6611091299879169819
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

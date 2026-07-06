@@ -1,0 +1,1820 @@
+fileFormatVersion: 2
+guid: a76bcd7a6c9eed14186568fea40a9f9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6918447010428359720
+    second: Robot21_0
+  - first:
+      213: 2680944589855697332
+    second: Robot21_1
+  - first:
+      213: 8090087666465338754
+    second: Robot21_2
+  - first:
+      213: -4162219341787526137
+    second: Robot21_3
+  - first:
+      213: -6854043955789373643
+    second: Robot21_4
+  - first:
+      213: -4742558724830381335
+    second: Robot21_5
+  - first:
+      213: -8620755815145690424
+    second: Robot21_6
+  - first:
+      213: 2443034124388521568
+    second: Robot21_7
+  - first:
+      213: -3545709557892936557
+    second: Robot21_8
+  - first:
+      213: 599065739113350993
+    second: Robot21_9
+  - first:
+      213: -178087049728975854
+    second: Robot21_10
+  - first:
+      213: 7624581673047742839
+    second: Robot21_11
+  - first:
+      213: -3791803297728753852
+    second: Robot21_12
+  - first:
+      213: 8998006134757556789
+    second: Robot21_13
+  - first:
+      213: 6079969286122255085
+    second: Robot21_14
+  - first:
+      213: 5829008188051369409
+    second: Robot21_15
+  - first:
+      213: 6379637173775433630
+    second: Robot21_16
+  - first:
+      213: 1991428557269854043
+    second: Robot21_17
+  - first:
+      213: 7789819307816567334
+    second: Robot21_18
+  - first:
+      213: 4006984863199392005
+    second: Robot21_19
+  - first:
+      213: -5735215375999353212
+    second: Robot21_20
+  - first:
+      213: 8842512673215394971
+    second: Robot21_21
+  - first:
+      213: 5992020176308365750
+    second: Robot21_22
+  - first:
+      213: 1369286152682368847
+    second: Robot21_23
+  - first:
+      213: -8539522789918693641
+    second: Robot21_24
+  - first:
+      213: -1350735717630413920
+    second: Robot21_25
+  - first:
+      213: 4630722804797898264
+    second: Robot21_26
+  - first:
+      213: 8323134718547566784
+    second: Robot21_27
+  - first:
+      213: 6015851099713963429
+    second: Robot21_28
+  - first:
+      213: 3983753669356047945
+    second: Robot21_29
+  - first:
+      213: 385682747421251431
+    second: Robot21_30
+  - first:
+      213: -3747193550730013157
+    second: Robot21_31
+  - first:
+      213: 5202052139986606447
+    second: Robot21_32
+  - first:
+      213: 3633804358122150079
+    second: Robot21_33
+  - first:
+      213: -108706925184720710
+    second: Robot21_34
+  - first:
+      213: -1032477608592619476
+    second: Robot21_35
+  - first:
+      213: 3997568147857172438
+    second: Robot21_36
+  - first:
+      213: -413182667885096955
+    second: Robot21_37
+  - first:
+      213: -8050239625961446493
+    second: Robot21_38
+  - first:
+      213: -5855076342003469869
+    second: Robot21_39
+  - first:
+      213: -3782393415499837887
+    second: Robot21_40
+  - first:
+      213: -8058341401564695953
+    second: Robot21_41
+  - first:
+      213: 1592509896902732277
+    second: Robot21_42
+  - first:
+      213: 7209404388062989264
+    second: Robot21_43
+  - first:
+      213: 6128386833783245078
+    second: Robot21_44
+  - first:
+      213: -5249400114951104882
+    second: Robot21_45
+  - first:
+      213: -2144417286899776543
+    second: Robot21_46
+  - first:
+      213: -2583209673072080576
+    second: Robot21_47
+  - first:
+      213: -8578098195161220506
+    second: Robot21_48
+  - first:
+      213: -1824112633988629986
+    second: Robot21_49
+  - first:
+      213: 2033203669102720980
+    second: Robot21_50
+  - first:
+      213: -5297759731606530892
+    second: Robot21_51
+  - first:
+      213: 7292032542205558303
+    second: Robot21_52
+  - first:
+      213: -9009146669848125700
+    second: Robot21_53
+  - first:
+      213: -7530356984467560179
+    second: Robot21_54
+  - first:
+      213: -650371198823739384
+    second: Robot21_55
+  - first:
+      213: 3478929921341494061
+    second: Robot21_56
+  - first:
+      213: -9181433153351774931
+    second: Robot21_57
+  - first:
+      213: 4440078882133694821
+    second: Robot21_58
+  - first:
+      213: 3229371570934028039
+    second: Robot21_59
+  - first:
+      213: -1696488049000272526
+    second: Robot21_60
+  - first:
+      213: -850838850622725367
+    second: Robot21_61
+  - first:
+      213: -3629060752948943291
+    second: Robot21_62
+  - first:
+      213: 1452437144110448571
+    second: Robot21_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Robot21_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1873
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82412f586e2430060800000000000000
+      internalID: 6918447010428359720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1873
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9aad476e0a43520800000000000000
+      internalID: 2680944589855697332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_2
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1873
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2857f699ed3c54070800000000000000
+      internalID: 8090087666465338754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_3
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1873
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c8e7f9f83dc36c0800000000000000
+      internalID: -4162219341787526137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_4
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1873
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fd244265b81e0a0800000000000000
+      internalID: -6854043955789373643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1717
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea3e0887fb0f2eb0800000000000000
+      internalID: -4742558724830381335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_6
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1717
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caabd6c24cec5880800000000000000
+      internalID: -8620755815145690424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_7
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1717
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066d556a79667e120800000000000000
+      internalID: 2443034124388521568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_8
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1717
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c851d61fb1bcec0800000000000000
+      internalID: -3545709557892936557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_9
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1717
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15745f0ad1f405800800000000000000
+      internalID: 599065739113350993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1561
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c9ec595ce478df0800000000000000
+      internalID: -178087049728975854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1561
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779d6f682a4ffc960800000000000000
+      internalID: 7624581673047742839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_12
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1561
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f09b49dfec06bc0800000000000000
+      internalID: -3791803297728753852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_13
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1561
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5328205f7e65fdc70800000000000000
+      internalID: 8998006134757556789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_14
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1561
+        width: 85
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23a984ad3606450800000000000000
+      internalID: 6079969286122255085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_15
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1405
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd25a9401cc4e050800000000000000
+      internalID: 5829008188051369409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_16
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1405
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ff2c27536098850800000000000000
+      internalID: 6379637173775433630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_17
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1405
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5763a7c8b9f2ab10800000000000000
+      internalID: 1991428557269854043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_18
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1405
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622c2e2636ffa1c60800000000000000
+      internalID: 7789819307816567334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_19
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1405
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501fd5fc08bab9730800000000000000
+      internalID: 4006984863199392005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1249
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e3333800c6860b0800000000000000
+      internalID: -5735215375999353212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_21
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1249
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b4e83d6ae6ba70800000000000000
+      internalID: 8842512673215394971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_22
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1249
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b965df6a9ee72350800000000000000
+      internalID: 5992020176308365750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_23
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1249
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f6e76408ea00310800000000000000
+      internalID: 1369286152682368847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_24
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1249
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f62b8354458d7980800000000000000
+      internalID: -8539522789918693641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_25
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1093
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3f4357509314de0800000000000000
+      internalID: -1350735717630413920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_26
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1093
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e77493bd1a34040800000000000000
+      internalID: 4630722804797898264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_27
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1093
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0afbcbde6b18370800000000000000
+      internalID: 8323134718547566784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_28
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1093
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5081ca3b89c7350800000000000000
+      internalID: 6015851099713963429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_29
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1093
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e40aefad2294730800000000000000
+      internalID: 3983753669356047945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_30
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 937
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7675a045a683a5500800000000000000
+      internalID: 385682747421251431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 937
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b165a10b15b4ffbc0800000000000000
+      internalID: -3747193550730013157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_32
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 937
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6956f21cd6613840800000000000000
+      internalID: 5202052139986606447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_33
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 937
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8132d9fcddd6230800000000000000
+      internalID: 3633804358122150079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_34
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 937
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab06db3a0abcd7ef0800000000000000
+      internalID: -108706925184720710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_35
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 781
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28ca45d517eba1f0800000000000000
+      internalID: -1032477608592619476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_36
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 781
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7617aec073a7730800000000000000
+      internalID: 3997568147857172438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_37
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 781
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005c5d7d84144af0800000000000000
+      internalID: -413182667885096955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_38
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 781
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a36bc156bdc74090800000000000000
+      internalID: -8050239625961446493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_39
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 781
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f616a6179ebea0800000000000000
+      internalID: -5855076342003469869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_40
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 625
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e0b548a3d328bc0800000000000000
+      internalID: -3782393415499837887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_41
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 625
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62b9e0b0350b2090800000000000000
+      internalID: -8058341401564695953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_42
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 625
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f96e22505bb91610800000000000000
+      internalID: 1592509896902732277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_43
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 625
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db03a80813fc0460800000000000000
+      internalID: 7209404388062989264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_44
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 625
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619c4d11b576c0550800000000000000
+      internalID: 6128386833783245078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_45
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 469
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86d17078626627b0800000000000000
+      internalID: -5249400114951104882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_46
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 469
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3c124d6df7d32e0800000000000000
+      internalID: -2144417286899776543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_47
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 469
+        width: 73
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0498f202d78962cd0800000000000000
+      internalID: -2583209673072080576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_48
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 469
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66afef4e32974f880800000000000000
+      internalID: -8578098195161220506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_49
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 468
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a3ec459337fa6e0800000000000000
+      internalID: -1824112633988629986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_50
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 312
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d773e4f6f3673c10800000000000000
+      internalID: 2033203669102720980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_51
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 312
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b45934c7939a76b0800000000000000
+      internalID: -5297759731606530892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_52
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 312
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e30c856f0823560800000000000000
+      internalID: 7292032542205558303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_53
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 312
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe1f4616d419f280800000000000000
+      internalID: -9009146669848125700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_54
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 312
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09edec583cce7790800000000000000
+      internalID: -7530356984467560179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_55
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 156
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80057f927da69f6f0800000000000000
+      internalID: -650371198823739384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_56
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 157
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d239900d454a74030800000000000000
+      internalID: 3478929921341494061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_57
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 157
+        width: 73
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d097d313ff49080800000000000000
+      internalID: -9181433153351774931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_58
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 157
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569da4008345e9d30800000000000000
+      internalID: 4440078882133694821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_59
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 157
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7079445755801dc20800000000000000
+      internalID: 3229371570934028039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_60
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27da4a99b1dd478e0800000000000000
+      internalID: -1696488049000272526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_61
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903e783c2963134f0800000000000000
+      internalID: -850838850622725367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_62
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546aa28097cf2adc0800000000000000
+      internalID: -3629060752948943291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robot21_63
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf394123e7182410800000000000000
+      internalID: 1452437144110448571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Robot21_0: 6918447010428359720
+      Robot21_1: 2680944589855697332
+      Robot21_10: -178087049728975854
+      Robot21_11: 7624581673047742839
+      Robot21_12: -3791803297728753852
+      Robot21_13: 8998006134757556789
+      Robot21_14: 6079969286122255085
+      Robot21_15: 5829008188051369409
+      Robot21_16: 6379637173775433630
+      Robot21_17: 1991428557269854043
+      Robot21_18: 7789819307816567334
+      Robot21_19: 4006984863199392005
+      Robot21_2: 8090087666465338754
+      Robot21_20: -5735215375999353212
+      Robot21_21: 8842512673215394971
+      Robot21_22: 5992020176308365750
+      Robot21_23: 1369286152682368847
+      Robot21_24: -8539522789918693641
+      Robot21_25: -1350735717630413920
+      Robot21_26: 4630722804797898264
+      Robot21_27: 8323134718547566784
+      Robot21_28: 6015851099713963429
+      Robot21_29: 3983753669356047945
+      Robot21_3: -4162219341787526137
+      Robot21_30: 385682747421251431
+      Robot21_31: -3747193550730013157
+      Robot21_32: 5202052139986606447
+      Robot21_33: 3633804358122150079
+      Robot21_34: -108706925184720710
+      Robot21_35: -1032477608592619476
+      Robot21_36: 3997568147857172438
+      Robot21_37: -413182667885096955
+      Robot21_38: -8050239625961446493
+      Robot21_39: -5855076342003469869
+      Robot21_4: -6854043955789373643
+      Robot21_40: -3782393415499837887
+      Robot21_41: -8058341401564695953
+      Robot21_42: 1592509896902732277
+      Robot21_43: 7209404388062989264
+      Robot21_44: 6128386833783245078
+      Robot21_45: -5249400114951104882
+      Robot21_46: -2144417286899776543
+      Robot21_47: -2583209673072080576
+      Robot21_48: -8578098195161220506
+      Robot21_49: -1824112633988629986
+      Robot21_5: -4742558724830381335
+      Robot21_50: 2033203669102720980
+      Robot21_51: -5297759731606530892
+      Robot21_52: 7292032542205558303
+      Robot21_53: -9009146669848125700
+      Robot21_54: -7530356984467560179
+      Robot21_55: -650371198823739384
+      Robot21_56: 3478929921341494061
+      Robot21_57: -9181433153351774931
+      Robot21_58: 4440078882133694821
+      Robot21_59: 3229371570934028039
+      Robot21_6: -8620755815145690424
+      Robot21_60: -1696488049000272526
+      Robot21_61: -850838850622725367
+      Robot21_62: -3629060752948943291
+      Robot21_63: 1452437144110448571
+      Robot21_7: 2443034124388521568
+      Robot21_8: -3545709557892936557
+      Robot21_9: 599065739113350993
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,5912 @@
+fileFormatVersion: 2
+guid: 8780fcb41971f1b4daaa08c6e5334828
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5078722317030277756
+    second: ojo2_0
+  - first:
+      213: 3997512701963973519
+    second: ojo2_1
+  - first:
+      213: 3583762895678516425
+    second: ojo2_2
+  - first:
+      213: -3967323323059010176
+    second: ojo2_3
+  - first:
+      213: -5802615639491931020
+    second: ojo2_4
+  - first:
+      213: -7150159604142810690
+    second: ojo2_5
+  - first:
+      213: -7850724808540252753
+    second: ojo2_6
+  - first:
+      213: 2397517582002636344
+    second: ojo2_7
+  - first:
+      213: -6611197841944129927
+    second: ojo2_8
+  - first:
+      213: -5989828961285658601
+    second: ojo2_9
+  - first:
+      213: 7783807640918222961
+    second: ojo2_10
+  - first:
+      213: -8279400322626607875
+    second: ojo2_11
+  - first:
+      213: 6906865269545538190
+    second: ojo2_12
+  - first:
+      213: -3112638525689656654
+    second: ojo2_13
+  - first:
+      213: -7926411114274408479
+    second: ojo2_14
+  - first:
+      213: 393334365025742460
+    second: ojo2_15
+  - first:
+      213: -951824619054770384
+    second: ojo2_16
+  - first:
+      213: 5722269299924688673
+    second: ojo2_17
+  - first:
+      213: 3974756706267926155
+    second: ojo2_18
+  - first:
+      213: 3040524249969147000
+    second: ojo2_19
+  - first:
+      213: -5467680910413875025
+    second: ojo2_20
+  - first:
+      213: 6099723002162657045
+    second: ojo2_21
+  - first:
+      213: -7890501196254548205
+    second: ojo2_22
+  - first:
+      213: -3969314994494034380
+    second: ojo2_23
+  - first:
+      213: 6543088425454788792
+    second: ojo2_24
+  - first:
+      213: 5903044722144075510
+    second: ojo2_25
+  - first:
+      213: -1221015995229021269
+    second: ojo2_26
+  - first:
+      213: 4962242917173526882
+    second: ojo2_27
+  - first:
+      213: -6114060436458059517
+    second: ojo2_28
+  - first:
+      213: -1205418939600821783
+    second: ojo2_29
+  - first:
+      213: 2169691248317734564
+    second: ojo2_30
+  - first:
+      213: 4829524595228809259
+    second: ojo2_31
+  - first:
+      213: 114453334416079101
+    second: ojo2_32
+  - first:
+      213: 1245354056432896357
+    second: ojo2_33
+  - first:
+      213: -2938127114294219597
+    second: ojo2_34
+  - first:
+      213: -4168675310329890834
+    second: ojo2_35
+  - first:
+      213: -1738809093972013923
+    second: ojo2_36
+  - first:
+      213: -6632732290695226016
+    second: ojo2_37
+  - first:
+      213: -8418741969357749899
+    second: ojo2_38
+  - first:
+      213: -2108332214506915324
+    second: ojo2_39
+  - first:
+      213: 2485676455576526367
+    second: ojo2_40
+  - first:
+      213: 211284860734791260
+    second: ojo2_41
+  - first:
+      213: 2391890843899864501
+    second: ojo2_42
+  - first:
+      213: 3286468626258081613
+    second: ojo2_43
+  - first:
+      213: 4095855839271328410
+    second: ojo2_44
+  - first:
+      213: 6053558839982076252
+    second: ojo2_45
+  - first:
+      213: -479387236305884255
+    second: ojo2_46
+  - first:
+      213: -4126036745737947494
+    second: ojo2_47
+  - first:
+      213: 5735459406053805478
+    second: ojo2_48
+  - first:
+      213: 3706461678477639365
+    second: ojo2_49
+  - first:
+      213: -3319200333071985446
+    second: ojo2_50
+  - first:
+      213: 315311275371551542
+    second: ojo2_51
+  - first:
+      213: -787785791113696167
+    second: ojo2_52
+  - first:
+      213: 1726691483476333380
+    second: ojo2_53
+  - first:
+      213: 3117238023600897744
+    second: ojo2_54
+  - first:
+      213: 8442866472487629051
+    second: ojo2_55
+  - first:
+      213: 3891414685873493169
+    second: ojo2_56
+  - first:
+      213: 758557885278515061
+    second: ojo2_57
+  - first:
+      213: 2756992372851119870
+    second: ojo2_58
+  - first:
+      213: -4521773675001189436
+    second: ojo2_59
+  - first:
+      213: 597047860965266871
+    second: ojo2_60
+  - first:
+      213: 318301202685741120
+    second: ojo2_61
+  - first:
+      213: 2590028011254857523
+    second: ojo2_62
+  - first:
+      213: -7340593364243471594
+    second: ojo2_63
+  - first:
+      213: -567383435322868628
+    second: ojo2_64
+  - first:
+      213: -8517942259338845572
+    second: ojo2_65
+  - first:
+      213: -1641104067002984530
+    second: ojo2_66
+  - first:
+      213: 7902081954790164865
+    second: ojo2_67
+  - first:
+      213: 2875728591362379648
+    second: ojo2_68
+  - first:
+      213: -6171581983111906062
+    second: ojo2_69
+  - first:
+      213: -5891628730076166549
+    second: ojo2_70
+  - first:
+      213: -4411969442532563471
+    second: ojo2_71
+  - first:
+      213: -2650737600159449116
+    second: ojo2_72
+  - first:
+      213: 6338386642503122973
+    second: ojo2_73
+  - first:
+      213: -592977276496105744
+    second: ojo2_74
+  - first:
+      213: 8905236571991652940
+    second: ojo2_75
+  - first:
+      213: 4422464966913191208
+    second: ojo2_76
+  - first:
+      213: 5103685450882502344
+    second: ojo2_77
+  - first:
+      213: -6173123553545081568
+    second: ojo2_78
+  - first:
+      213: 1060200446620336188
+    second: ojo2_79
+  - first:
+      213: -1782061617797650880
+    second: ojo2_80
+  - first:
+      213: -8167173010726866406
+    second: ojo2_81
+  - first:
+      213: 629794221408560117
+    second: ojo2_82
+  - first:
+      213: 4899810760023973796
+    second: ojo2_83
+  - first:
+      213: -4859286135869818923
+    second: ojo2_84
+  - first:
+      213: -3015715265076911263
+    second: ojo2_85
+  - first:
+      213: 1888582680326744689
+    second: ojo2_86
+  - first:
+      213: 4789014835987591649
+    second: ojo2_87
+  - first:
+      213: -1082199876286897603
+    second: ojo2_88
+  - first:
+      213: 8860430192301253010
+    second: ojo2_89
+  - first:
+      213: -3122786221136473383
+    second: ojo2_90
+  - first:
+      213: 3813539445907979518
+    second: ojo2_91
+  - first:
+      213: -484963689915868318
+    second: ojo2_92
+  - first:
+      213: 8706191369735907593
+    second: ojo2_93
+  - first:
+      213: -3223021001343090370
+    second: ojo2_94
+  - first:
+      213: 2542744225941154101
+    second: ojo2_95
+  - first:
+      213: -6226653266284358982
+    second: ojo2_96
+  - first:
+      213: 4818504034149253304
+    second: ojo2_97
+  - first:
+      213: 1193176841045385584
+    second: ojo2_98
+  - first:
+      213: 8165246793185742301
+    second: ojo2_99
+  - first:
+      213: 8251060763702131266
+    second: ojo2_100
+  - first:
+      213: -8304964650083568265
+    second: ojo2_101
+  - first:
+      213: -3107092172902049340
+    second: ojo2_102
+  - first:
+      213: 4120942100217254964
+    second: ojo2_103
+  - first:
+      213: 9070411660327408184
+    second: ojo2_104
+  - first:
+      213: 6638470754284107609
+    second: ojo2_105
+  - first:
+      213: 8123424834860730486
+    second: ojo2_106
+  - first:
+      213: 6402282996266243004
+    second: ojo2_107
+  - first:
+      213: 2807130881521160156
+    second: ojo2_108
+  - first:
+      213: 9146524275885048175
+    second: ojo2_109
+  - first:
+      213: -5335012244001734180
+    second: ojo2_110
+  - first:
+      213: -6160140051792848895
+    second: ojo2_111
+  - first:
+      213: -7089999527837736321
+    second: ojo2_112
+  - first:
+      213: 1929934157280845731
+    second: ojo2_113
+  - first:
+      213: -1735704901990254948
+    second: ojo2_114
+  - first:
+      213: -2282332418708402600
+    second: ojo2_115
+  - first:
+      213: -1149642115485658111
+    second: ojo2_116
+  - first:
+      213: 1125864335540036076
+    second: ojo2_117
+  - first:
+      213: 2315450879959491735
+    second: ojo2_118
+  - first:
+      213: 7560279126073855672
+    second: ojo2_119
+  - first:
+      213: -2074190248607110983
+    second: ojo2_120
+  - first:
+      213: -5273921007588690060
+    second: ojo2_121
+  - first:
+      213: -9158963054669112322
+    second: ojo2_122
+  - first:
+      213: -356588620361287891
+    second: ojo2_123
+  - first:
+      213: -1010073501890623279
+    second: ojo2_124
+  - first:
+      213: -6217487430141226262
+    second: ojo2_125
+  - first:
+      213: -6175641718579095813
+    second: ojo2_126
+  - first:
+      213: -8119714242406802365
+    second: ojo2_127
+  - first:
+      213: -6078813402769577670
+    second: ojo2_128
+  - first:
+      213: -1196550744344083385
+    second: ojo2_129
+  - first:
+      213: 29199904064364314
+    second: ojo2_130
+  - first:
+      213: -514706994598288027
+    second: ojo2_131
+  - first:
+      213: -1485632082762156468
+    second: ojo2_132
+  - first:
+      213: 6139770076981772166
+    second: ojo2_133
+  - first:
+      213: 1030814667315488593
+    second: ojo2_134
+  - first:
+      213: -4975865460776298985
+    second: ojo2_135
+  - first:
+      213: -8195740323136819338
+    second: ojo2_136
+  - first:
+      213: -8830823897497514699
+    second: ojo2_137
+  - first:
+      213: 4319619988488583665
+    second: ojo2_138
+  - first:
+      213: 468635515604136687
+    second: ojo2_139
+  - first:
+      213: 6986636684086716190
+    second: ojo2_140
+  - first:
+      213: 2157590050888272683
+    second: ojo2_141
+  - first:
+      213: -1852129442450880628
+    second: ojo2_142
+  - first:
+      213: 4797504989671796081
+    second: ojo2_143
+  - first:
+      213: 261019637256054522
+    second: ojo2_144
+  - first:
+      213: 2861759719541105236
+    second: ojo2_145
+  - first:
+      213: -265200630304279894
+    second: ojo2_146
+  - first:
+      213: 570945139035867904
+    second: ojo2_147
+  - first:
+      213: 2948789917558290083
+    second: ojo2_148
+  - first:
+      213: -933379412696294226
+    second: ojo2_149
+  - first:
+      213: -1521084685406553936
+    second: ojo2_150
+  - first:
+      213: 6893395057012297529
+    second: ojo2_151
+  - first:
+      213: 8362001646324609549
+    second: ojo2_152
+  - first:
+      213: -3552362943443316486
+    second: ojo2_153
+  - first:
+      213: 5035439578246638486
+    second: ojo2_154
+  - first:
+      213: -7769552061179869770
+    second: ojo2_155
+  - first:
+      213: 2460775725609564629
+    second: ojo2_156
+  - first:
+      213: 1368541170584094080
+    second: ojo2_157
+  - first:
+      213: 3383107325354591826
+    second: ojo2_158
+  - first:
+      213: -2930944547981528957
+    second: ojo2_159
+  - first:
+      213: -8460635939494782564
+    second: ojo2_160
+  - first:
+      213: 519138983890825547
+    second: ojo2_161
+  - first:
+      213: -5220505383579099327
+    second: ojo2_162
+  - first:
+      213: -7757487219670403876
+    second: ojo2_163
+  - first:
+      213: -4247013402712679117
+    second: ojo2_164
+  - first:
+      213: 4832679070531573722
+    second: ojo2_165
+  - first:
+      213: 713960473784821873
+    second: ojo2_166
+  - first:
+      213: 8016665638982671444
+    second: ojo2_167
+  - first:
+      213: 7968285504457395371
+    second: ojo2_168
+  - first:
+      213: -1945276225446435625
+    second: ojo2_169
+  - first:
+      213: -1104546477293947734
+    second: ojo2_170
+  - first:
+      213: 5410143761905484311
+    second: ojo2_171
+  - first:
+      213: 3609319372174448645
+    second: ojo2_172
+  - first:
+      213: -7918049199902019345
+    second: ojo2_173
+  - first:
+      213: -6808101159441303493
+    second: ojo2_174
+  - first:
+      213: 2580709637139750981
+    second: ojo2_175
+  - first:
+      213: 987903027865538674
+    second: ojo2_176
+  - first:
+      213: -8731291499041196256
+    second: ojo2_177
+  - first:
+      213: -6204714268624644017
+    second: ojo2_178
+  - first:
+      213: 6053604615225715949
+    second: ojo2_179
+  - first:
+      213: 406415053128477004
+    second: ojo2_180
+  - first:
+      213: -2068312197775053250
+    second: ojo2_181
+  - first:
+      213: 3153652864216368431
+    second: ojo2_182
+  - first:
+      213: -8560121317344397984
+    second: ojo2_183
+  - first:
+      213: -5037725275781986174
+    second: ojo2_184
+  - first:
+      213: -7233674672555224971
+    second: ojo2_185
+  - first:
+      213: 7166208306363238346
+    second: ojo2_186
+  - first:
+      213: -2880620217458294071
+    second: ojo2_187
+  - first:
+      213: 3248634249521225353
+    second: ojo2_188
+  - first:
+      213: -718771657337225687
+    second: ojo2_189
+  - first:
+      213: -8603879105180367939
+    second: ojo2_190
+  - first:
+      213: -963915671789027991
+    second: ojo2_191
+  - first:
+      213: 420793371255038101
+    second: ojo2_192
+  - first:
+      213: -2634826822862541562
+    second: ojo2_193
+  - first:
+      213: 7144351573684882643
+    second: ojo2_194
+  - first:
+      213: -3329696505960551149
+    second: ojo2_195
+  - first:
+      213: 724919006690156321
+    second: ojo2_196
+  - first:
+      213: -2522240013294182348
+    second: ojo2_197
+  - first:
+      213: 3776065081979737727
+    second: ojo2_198
+  - first:
+      213: -4501000452722873617
+    second: ojo2_199
+  - first:
+      213: -919735999239822715
+    second: ojo2_200
+  - first:
+      213: 3811303509139354357
+    second: ojo2_201
+  - first:
+      213: 8173887816163675399
+    second: ojo2_202
+  - first:
+      213: -8800282552257951443
+    second: ojo2_203
+  - first:
+      213: -6656968699000514616
+    second: ojo2_204
+  - first:
+      213: 2029930831657225297
+    second: ojo2_205
+  - first:
+      213: -3147136125948584059
+    second: ojo2_206
+  - first:
+      213: -8415581339193854534
+    second: ojo2_207
+  - first:
+      213: 4949674042439276383
+    second: ojo2_208
+  - first:
+      213: -1811847688135167435
+    second: ojo2_209
+  - first:
+      213: 1210389244079054815
+    second: ojo2_210
+  - first:
+      213: -816404640495639640
+    second: ojo2_211
+  - first:
+      213: 5549221098137501233
+    second: ojo2_212
+  - first:
+      213: -1015107921213058292
+    second: ojo2_213
+  - first:
+      213: -4255239997906585467
+    second: ojo2_214
+  - first:
+      213: 7815519310662144314
+    second: ojo2_215
+  - first:
+      213: 925016854978901398
+    second: ojo2_216
+  - first:
+      213: 2752987938856936118
+    second: ojo2_217
+  - first:
+      213: 8141357001853482328
+    second: ojo2_218
+  - first:
+      213: -4108417819001120057
+    second: ojo2_219
+  - first:
+      213: -8530239343373317384
+    second: ojo2_220
+  - first:
+      213: 3413290770358911951
+    second: ojo2_221
+  - first:
+      213: 2037886683487138870
+    second: ojo2_222
+  - first:
+      213: 110035133248142217
+    second: ojo2_223
+  - first:
+      213: -6453279619780004078
+    second: ojo2_224
+  - first:
+      213: 1943472678040760647
+    second: ojo2_225
+  - first:
+      213: -2819617056359027152
+    second: ojo2_226
+  - first:
+      213: 8687595206671990358
+    second: ojo2_227
+  - first:
+      213: -4790140086197721027
+    second: ojo2_228
+  - first:
+      213: 2332301318896224473
+    second: ojo2_229
+  - first:
+      213: -1310632806262460180
+    second: ojo2_230
+  - first:
+      213: 6323871797940438643
+    second: ojo2_231
+  - first:
+      213: 7376439353818865954
+    second: ojo2_232
+  - first:
+      213: 7817011434524123160
+    second: ojo2_233
+  - first:
+      213: -8252761608297193282
+    second: ojo2_234
+  - first:
+      213: 4990613538867767377
+    second: ojo2_235
+  - first:
+      213: 3916937275764171128
+    second: ojo2_236
+  - first:
+      213: -4001072070512845801
+    second: ojo2_237
+  - first:
+      213: -6033668455700902458
+    second: ojo2_238
+  - first:
+      213: 59830477825461739
+    second: ojo2_239
+  - first:
+      213: -4354625678915645487
+    second: ojo2_240
+  - first:
+      213: -9215397497562425161
+    second: ojo2_241
+  - first:
+      213: 1803660282999535818
+    second: ojo2_242
+  - first:
+      213: 363389260944915040
+    second: ojo2_243
+  - first:
+      213: -2816346647766151338
+    second: ojo2_244
+  - first:
+      213: -756186097979751234
+    second: ojo2_245
+  - first:
+      213: 3624757423228406395
+    second: ojo2_246
+  - first:
+      213: 5053814853806452528
+    second: ojo2_247
+  - first:
+      213: -8859218322340292836
+    second: ojo2_248
+  - first:
+      213: -5696758992299290547
+    second: ojo2_249
+  - first:
+      213: -4976851308756797042
+    second: ojo2_250
+  - first:
+      213: -3429646116914054158
+    second: ojo2_251
+  - first:
+      213: 6506961950542685847
+    second: ojo2_252
+  - first:
+      213: 6728122587833403966
+    second: ojo2_253
+  - first:
+      213: -4819568721224938891
+    second: ojo2_254
+  - first:
+      213: -4067496263972204159
+    second: ojo2_255
+  - first:
+      213: -6692809412894229755
+    second: ojo2_256
+  - first:
+      213: 8052249241649200542
+    second: ojo2_257
+  - first:
+      213: 2428242200252633212
+    second: ojo2_258
+  - first:
+      213: -1176904742563768839
+    second: ojo2_259
+  - first:
+      213: -6785437214542734454
+    second: ojo2_260
+  - first:
+      213: -8493718861551800329
+    second: ojo2_261
+  - first:
+      213: 6115212134233635365
+    second: ojo2_262
+  - first:
+      213: 4737000039501064390
+    second: ojo2_263
+  - first:
+      213: 106919767671092292
+    second: ojo2_264
+  - first:
+      213: -5225331101825943396
+    second: ojo2_265
+  - first:
+      213: -6404637270766359236
+    second: ojo2_266
+  - first:
+      213: 7664576696962712833
+    second: ojo2_267
+  - first:
+      213: 1782478363752154688
+    second: ojo2_268
+  - first:
+      213: -2930522275725261590
+    second: ojo2_269
+  - first:
+      213: -5487868923737072778
+    second: ojo2_270
+  - first:
+      213: -5463949413187189469
+    second: ojo2_271
+  - first:
+      213: -6483775845263238298
+    second: ojo2_272
+  - first:
+      213: -5319073624896018657
+    second: ojo2_273
+  - first:
+      213: -9221782169445907551
+    second: ojo2_274
+  - first:
+      213: -3090242727072103387
+    second: ojo2_275
+  - first:
+      213: -6037096584607151910
+    second: ojo2_276
+  - first:
+      213: -3507323219700757878
+    second: ojo2_277
+  - first:
+      213: 7333205957174166103
+    second: ojo2_278
+  - first:
+      213: 61553894642432261
+    second: ojo2_279
+  - first:
+      213: 1189330192223454985
+    second: ojo2_280
+  - first:
+      213: -6555883189141682484
+    second: ojo2_281
+  - first:
+      213: 7980080545771439051
+    second: ojo2_282
+  - first:
+      213: 1642199892994232847
+    second: ojo2_283
+  - first:
+      213: -97138602068844850
+    second: ojo2_284
+  - first:
+      213: -3920426318273257120
+    second: ojo2_285
+  - first:
+      213: 3662784800108435428
+    second: ojo2_286
+  - first:
+      213: 6077144206156604126
+    second: ojo2_287
+  - first:
+      213: 1483513661232306904
+    second: ojo2_288
+  - first:
+      213: 580481570395662257
+    second: ojo2_289
+  - first:
+      213: 739965302511604813
+    second: ojo2_290
+  - first:
+      213: -5754600850578057528
+    second: ojo2_291
+  - first:
+      213: 6077731104198583523
+    second: ojo2_292
+  - first:
+      213: -6476832988412928027
+    second: ojo2_293
+  - first:
+      213: 4123467524759958259
+    second: ojo2_294
+  - first:
+      213: 4970452035643550612
+    second: ojo2_295
+  - first:
+      213: 1398654563774437206
+    second: ojo2_296
+  - first:
+      213: -8909332684909414711
+    second: ojo2_297
+  - first:
+      213: -6364474120280999792
+    second: ojo2_298
+  - first:
+      213: 7116287901625958252
+    second: ojo2_299
+  - first:
+      213: 5250144523073109219
+    second: ojo2_300
+  - first:
+      213: 2233829628334714309
+    second: ojo2_301
+  - first:
+      213: 7569830526145072783
+    second: ojo2_302
+  - first:
+      213: 5228238570266314472
+    second: ojo2_303
+  - first:
+      213: -5936506547656328356
+    second: ojo2_304
+  - first:
+      213: 7081674916447626644
+    second: ojo2_305
+  - first:
+      213: 4412033957557009829
+    second: ojo2_306
+  - first:
+      213: 2472512019503210840
+    second: ojo2_307
+  - first:
+      213: 693632600353027696
+    second: ojo2_308
+  - first:
+      213: 8795766063064744953
+    second: ojo2_309
+  - first:
+      213: -5937853971396626349
+    second: ojo2_310
+  - first:
+      213: 6555176994843959779
+    second: ojo2_311
+  - first:
+      213: -1835934632538741161
+    second: ojo2_312
+  - first:
+      213: 2680291963042616516
+    second: ojo2_313
+  - first:
+      213: 8416064913831505248
+    second: ojo2_314
+  - first:
+      213: -8805102283577022890
+    second: ojo2_315
+  - first:
+      213: -5913607881217033800
+    second: ojo2_316
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ojo2_0
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 12084
+        width: 370
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7240730a0f3b7640800000000000000
+      internalID: 5078722317030277756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_1
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 12083
+        width: 370
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83bca96f940a7730800000000000000
+      internalID: 3997512701963973519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_2
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 12083
+        width: 370
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cca424bd551cb130800000000000000
+      internalID: 3583762895678516425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_3
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 12083
+        width: 370
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08502fb157c31f8c0800000000000000
+      internalID: -3967323323059010176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_4
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 12082
+        width: 370
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47415f7c1d7f87fa0800000000000000
+      internalID: -5802615639491931020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_5
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 11681
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb958b329b785cc90800000000000000
+      internalID: -7150159604142810690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_6
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 11681
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa59c9da16f9c0390800000000000000
+      internalID: -7850724808540252753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_7
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 11681
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836450ac981b54120800000000000000
+      internalID: 2397517582002636344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_8
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 11681
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e4713279e4044a0800000000000000
+      internalID: -6611197841944129927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_9
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 11681
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718a8319b4adfdca0800000000000000
+      internalID: -5989828961285658601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_10
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 11281
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178e6ec1fc3a50c60800000000000000
+      internalID: 7783807640918222961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_11
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 11281
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df42690d549a91d80800000000000000
+      internalID: -8279400322626607875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_12
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 11281
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e829eb65e5d1adf50800000000000000
+      internalID: 6906865269545538190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_13
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 11281
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba821a90cfadc4d0800000000000000
+      internalID: -3112638525689656654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_14
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 11281
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e737f5661bbff190800000000000000
+      internalID: -7926411114274408479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 10881
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e20516587657500800000000000000
+      internalID: 393334365025742460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_16
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 10881
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037d4cc4d807ac2f0800000000000000
+      internalID: -951824619054770384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_17
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 10881
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f52234c95996f40800000000000000
+      internalID: 5722269299924688673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_18
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 10881
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e83b94a2c292730800000000000000
+      internalID: 3974756706267926155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_19
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 10881
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c3f5a22bc123a20800000000000000
+      internalID: 3040524249969147000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_20
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 10481
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8b8955e25ee14b0800000000000000
+      internalID: -5467680910413875025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_21
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 10481
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5173f24b0c196a450800000000000000
+      internalID: 6099723002162657045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_22
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 10481
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fe379b7fe4f7290800000000000000
+      internalID: -7890501196254548205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_23
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 10481
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e2d87fa092ae8c0800000000000000
+      internalID: -3969314994494034380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_24
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 10481
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0e3359148bdca50800000000000000
+      internalID: 6543088425454788792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_25
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 10081
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe54ac26e3dbe150800000000000000
+      internalID: 5903044722144075510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_26
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 10081
+        width: 370
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babdd4beb641e0fe0800000000000000
+      internalID: -1221015995229021269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_27
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 10081
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261835f54ad6dd440800000000000000
+      internalID: 4962242917173526882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_28
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 10081
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309c5ad3d6e762ba0800000000000000
+      internalID: -6114060436458059517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_29
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 10081
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1a09b6cdd754fe0800000000000000
+      internalID: -1205418939600821783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_30
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 9681
+        width: 370
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae9040e1ba4c1e10800000000000000
+      internalID: 2169691248317734564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_31
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 9681
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2810ac080be50340800000000000000
+      internalID: 4829524595228809259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_32
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 9681
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8ba3583be969100800000000000000
+      internalID: 114453334416079101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_33
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 9681
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56946498ae2684110800000000000000
+      internalID: 1245354056432896357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_34
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 9681
+        width: 370
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcac87d4fca937d0800000000000000
+      internalID: -2938127114294219597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_35
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 9281
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee778df44e3e526c0800000000000000
+      internalID: -4168675310329890834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_36
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 9281
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c449577528ed7e0800000000000000
+      internalID: -1738809093972013923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_37
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 9281
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d19d29f1dc3f3a0800000000000000
+      internalID: -6632732290695226016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_38
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 9281
+        width: 370
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57142c488ce9a2b80800000000000000
+      internalID: -8418741969357749899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_39
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 9281
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a7dc57503bdb2e0800000000000000
+      internalID: -2108332214506915324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_40
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 8881
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ed0311195ee7220800000000000000
+      internalID: 2485676455576526367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_41
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 8881
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ed38e1672aee200800000000000000
+      internalID: 211284860734791260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_42
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 8881
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5292cbc04b13120800000000000000
+      internalID: 2391890843899864501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_43
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 8881
+        width: 370
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4734999dc1eb9d20800000000000000
+      internalID: 3286468626258081613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_44
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 8881
+        width: 370
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a1afe5f2767d830800000000000000
+      internalID: 4095855839271328410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_45
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 8481
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51be0c11bf820450800000000000000
+      internalID: 6053558839982076252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_46
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 8486
+        width: 314
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aba12639dfd859f0800000000000000
+      internalID: -479387236305884255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_49
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 8481
+        width: 370
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cef147424fff6330800000000000000
+      internalID: 3706461678477639365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_50
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 8481
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4d2e802e4dfe1d0800000000000000
+      internalID: -3319200333071985446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_51
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 8481
+        width: 370
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b52323fe5306400800000000000000
+      internalID: 315311275371551542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_53
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 8081
+        width: 370
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4439c4d71c076f710800000000000000
+      internalID: 1726691483476333380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_54
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 8081
+        width: 370
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de72157777a24b20800000000000000
+      internalID: 3117238023600897744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_55
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 8081
+        width: 370
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf03ea213561b2570800000000000000
+      internalID: 8442866472487629051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_56
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 8081
+        width: 370
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b45a390a05110630800000000000000
+      internalID: 3891414685873493169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_57
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 8081
+        width: 370
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fe89da060f68a00800000000000000
+      internalID: 758557885278515061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_58
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 6874
+        width: 367
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef69048b4fdc24620800000000000000
+      internalID: 2756992372851119870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_59
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 6449
+        width: 360
+        height: 288
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb67daccce6f31c0800000000000000
+      internalID: -4521773675001189436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_60
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 6457
+        width: 294
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5ddb2cdd3294800800000000000000
+      internalID: 597047860965266871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_74
+      rect:
+        serializedVersion: 2
+        x: 3265
+        y: 7777
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe229a0f4255c7f0800000000000000
+      internalID: -592977276496105744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_94
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 7281
+        width: 370
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31425fb9778543d0800000000000000
+      internalID: -3223021001343090370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_95
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 7281
+        width: 370
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539e5e5c664a94320800000000000000
+      internalID: 2542744225941154101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_96
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 7281
+        width: 370
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2589338db7699a0800000000000000
+      internalID: -6226653266284358982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_107
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 6881
+        width: 370
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb319ffd67a79d850800000000000000
+      internalID: 6402282996266243004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_122
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 6881
+        width: 370
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb5587c0a3d4e080800000000000000
+      internalID: -9158963054669112322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_135
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 6883
+        width: 370
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7161b480abc22fab0800000000000000
+      internalID: -4975865460776298985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_157
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 6881
+        width: 370
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085892d91f80ef210800000000000000
+      internalID: 1368541170584094080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_171
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 6474
+        width: 292
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7120c285611b41b40800000000000000
+      internalID: 5410143761905484311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_180
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 6481
+        width: 370
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4928196650e3a500800000000000000
+      internalID: 406415053128477004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_181
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 6481
+        width: 370
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ea207b301eb43e0800000000000000
+      internalID: -2068312197775053250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_182
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 6081
+        width: 370
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25828c329604cb20800000000000000
+      internalID: 3153652864216368431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_183
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 6081
+        width: 370
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065307de307543980800000000000000
+      internalID: -8560121317344397984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_184
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 6081
+        width: 370
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288020d7d87661ab0800000000000000
+      internalID: -5037725275781986174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_185
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 6081
+        width: 370
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5701b910633dc9b90800000000000000
+      internalID: -7233674672555224971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_186
+      rect:
+        serializedVersion: 2
+        x: 3475
+        y: 6111
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac70c378c7c737360800000000000000
+      internalID: 7166208306363238346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_187
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 6081
+        width: 370
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c20795ac2bf508d0800000000000000
+      internalID: -2880620217458294071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_188
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 5681
+        width: 370
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e51ef43a7751d20800000000000000
+      internalID: 3248634249521225353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_189
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 5699
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ebbc16cf86606f0800000000000000
+      internalID: -718771657337225687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_190
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 5681
+        width: 370
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db381550a81e89880800000000000000
+      internalID: -8603879105180367939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_191
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 5711
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d3595bdcb7f92f0800000000000000
+      internalID: -963915671789027991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_192
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 5681
+        width: 370
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590ee797755f6d500800000000000000
+      internalID: 420793371255038101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_193
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 5681
+        width: 370
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d6b9ae6f63f6bd0800000000000000
+      internalID: -2634826822862541562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_194
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 5681
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc8df367e5d52360800000000000000
+      internalID: 7144351573684882643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_195
+      rect:
+        serializedVersion: 2
+        x: 3571
+        y: 5711
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dac585baa8ac1d0800000000000000
+      internalID: -3329696505960551149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_196
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 5281
+        width: 370
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f12bceefd6f0a00800000000000000
+      internalID: 724919006690156321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_197
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 5281
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430e25142143ffcd0800000000000000
+      internalID: -2522240013294182348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_198
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 5281
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7698248f27476430800000000000000
+      internalID: 3776065081979737727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_199
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 5281
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaa4918feb3981c0800000000000000
+      internalID: -4501000452722873617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_200
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 5281
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582eb2e4bf07c33f0800000000000000
+      internalID: -919735999239822715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_201
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 4881
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f27371395874e430800000000000000
+      internalID: 3811303509139354357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_202
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 4881
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d445469ab7f6170800000000000000
+      internalID: 8173887816163675399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_203
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 4881
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29c89505ad1fd580800000000000000
+      internalID: -8800282552257951443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_204
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 4881
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c71e270d32bd93a0800000000000000
+      internalID: -6656968699000514616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_205
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 4881
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cca8b1653cb2c10800000000000000
+      internalID: 2029930831657225297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_206
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 4481
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f19012e502354d0800000000000000
+      internalID: -3147136125948584059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_207
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 4481
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b1f21c59d53b80800000000000000
+      internalID: -8415581339193854534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_208
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 4481
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57909d2156c0b440800000000000000
+      internalID: 4949674042439276383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_209
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 4481
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532379190260bd6e0800000000000000
+      internalID: -1811847688135167435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_210
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 4481
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf1945ca9a2cc010800000000000000
+      internalID: 1210389244079054815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_211
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 4081
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3e6421e4c8ba4f0800000000000000
+      internalID: -816404640495639640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_212
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 4081
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13eb69e003bc20d40800000000000000
+      internalID: 5549221098137501233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_213
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 4081
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03196359bc99e1f0800000000000000
+      internalID: -1015107921213058292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_214
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 4081
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5887eb264c952f4c0800000000000000
+      internalID: -4255239997906585467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_215
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 4081
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a311937976d467c60800000000000000
+      internalID: 7815519310662144314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_216
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 3681
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695344cbde156dc00800000000000000
+      internalID: 925016854978901398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_217
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 3681
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2a086c1f3943620800000000000000
+      internalID: 2752987938856936118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_218
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 3681
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855bd15fe09ebf070800000000000000
+      internalID: 8141357001853482328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_219
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 3681
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca9d8dc2c7fbf6c0800000000000000
+      internalID: -4108417819001120057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_220
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 3681
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa0c2923808e9980800000000000000
+      internalID: -8530239343373317384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_221
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 3281
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3cc5a0fd17e5f20800000000000000
+      internalID: 3413290770358911951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_222
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 3281
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634ffb53427084c10800000000000000
+      internalID: 2037886683487138870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_223
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 3281
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b7116ee5ce68100800000000000000
+      internalID: 110035133248142217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_224
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 3281
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217beb270685176a0800000000000000
+      internalID: -6453279619780004078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_225
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 3281
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741fb4d8a1a98fa10800000000000000
+      internalID: 1943472678040760647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_226
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2881
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e6619e935bed8d0800000000000000
+      internalID: -2819617056359027152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_227
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 2881
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ef116cfc9809870800000000000000
+      internalID: 8687595206671990358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_228
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 2881
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3863d988f0068db0800000000000000
+      internalID: -4790140086197721027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_229
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 2881
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d80cf541bffd5020800000000000000
+      internalID: 2332301318896224473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_230
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 2881
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0b0cf1862bfcde0800000000000000
+      internalID: -1310632806262460180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_231
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2481
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376c95915e7e2c750800000000000000
+      internalID: 6323871797940438643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_232
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 2481
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221e59f92806e5660800000000000000
+      internalID: 7376439353818865954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_233
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 2481
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8102affbb7a9b7c60800000000000000
+      internalID: 7817011434524123160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_234
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 2481
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0e671da0d487d80800000000000000
+      internalID: -8252761608297193282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_235
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 2481
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158e77b7298324540800000000000000
+      internalID: 4990613538867767377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_236
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2081
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871e86113b1cb5630800000000000000
+      internalID: 3916937275764171128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_237
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 2081
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c585486265978c0800000000000000
+      internalID: -4001072070512845801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_238
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 2105
+        width: 52
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc77dd18a144ca0800000000000000
+      internalID: -6033668455700902458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_239
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 2081
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4789a08f84d000800000000000000
+      internalID: 59830477825461739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_240
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 2153
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df407e44034193c0800000000000000
+      internalID: -4354625678915645487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_241
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 2081
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b894cd1dc45c1080800000000000000
+      internalID: -9215397497562425161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_242
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 2117
+        width: 52
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8faaf9873e70910800000000000000
+      internalID: 1803660282999535818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_243
+      rect:
+        serializedVersion: 2
+        x: 2879
+        y: 2105
+        width: 52
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a30d58b940b0500800000000000000
+      internalID: 363389260944915040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_244
+      rect:
+        serializedVersion: 2
+        x: 3451
+        y: 2099
+        width: 88
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f498f35a35ae8d0800000000000000
+      internalID: -2816346647766151338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_245
+      rect:
+        serializedVersion: 2
+        x: 3667
+        y: 2153
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb404d510cc7185f0800000000000000
+      internalID: -756186097979751234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_246
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 2081
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a4d70fba9bd4230800000000000000
+      internalID: 3624757423228406395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_247
+      rect:
+        serializedVersion: 2
+        x: 3439
+        y: 2093
+        width: 16
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fe9b155d1c22640800000000000000
+      internalID: 5053814853806452528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_248
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1681
+        width: 370
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17564dbfdbbd0580800000000000000
+      internalID: -8859218322340292836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_249
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1693
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d401df411eb01f0b0800000000000000
+      internalID: -5696758992299290547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_250
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1699
+        width: 76
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89fc996a1caeeab0800000000000000
+      internalID: -4976851308756797042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_251
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 1681
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb3a0817037760d0800000000000000
+      internalID: -3429646116914054158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_252
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 1753
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796641d2b6f5d4a50800000000000000
+      internalID: 6506961950542685847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_253
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 1681
+        width: 370
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a8715b8d71f5d50800000000000000
+      internalID: 6728122587833403966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_254
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 1681
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57acdc088c37d1db0800000000000000
+      internalID: -4819568721224938891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_255
+      rect:
+        serializedVersion: 2
+        x: 3553
+        y: 1699
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18155bcc2b95d87c0800000000000000
+      internalID: -4067496263972204159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_256
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1693
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b7c0b8c4d5e13a0800000000000000
+      internalID: -6692809412894229755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_257
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1681
+        width: 370
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9db86bc5065fbf60800000000000000
+      internalID: 8052249241649200542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_258
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1281
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70dbae6a69d2b120800000000000000
+      internalID: 2428242200252633212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_259
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1281
+        width: 370
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f593054f5bcaafe0800000000000000
+      internalID: -1176904742563768839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_260
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 1281
+        width: 370
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd67dddc845d1a0800000000000000
+      internalID: -6785437214542734454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_261
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 1281
+        width: 370
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff6b2372bf302a80800000000000000
+      internalID: -8493718861551800329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_262
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 1281
+        width: 370
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a772b49099dd450800000000000000
+      internalID: 6115212134233635365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_263
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 881
+        width: 376
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8e87f20743db140800000000000000
+      internalID: 4737000039501064390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_264
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 995
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444b08356fadb7100800000000000000
+      internalID: 106919767671092292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_265
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1001
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c983dd14c05eb77b0800000000000000
+      internalID: -5225331101825943396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_266
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 881
+        width: 370
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d6eb0e5582e17a0800000000000000
+      internalID: -6404637270766359236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_267
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 881
+        width: 382
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1050330b5eb0e5a60800000000000000
+      internalID: 7664576696962712833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_268
+      rect:
+        serializedVersion: 2
+        x: 2891
+        y: 995
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046444bb0a2acb810800000000000000
+      internalID: 1782478363752154688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_269
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 1001
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4c60d4481b457d0800000000000000
+      internalID: -2930522275725261590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_270
+      rect:
+        serializedVersion: 2
+        x: 3427
+        y: 881
+        width: 376
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b1fb23a4c27d3b0800000000000000
+      internalID: -5487868923737072778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_271
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 881
+        width: 370
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325064c35f62c24b0800000000000000
+      internalID: -5463949413187189469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_272
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 989
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b93d3a8300506a0800000000000000
+      internalID: -6483775845263238298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_273
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 983
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f176ce548bade26b0800000000000000
+      internalID: -5319073624896018657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_274
+      rect:
+        serializedVersion: 2
+        x: 2837
+        y: 989
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3452ad9f5a50080800000000000000
+      internalID: -9221782169445907551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_275
+      rect:
+        serializedVersion: 2
+        x: 3625
+        y: 983
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524022fcc904d15d0800000000000000
+      internalID: -3090242727072103387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_276
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 977
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad844c764ace73ca0800000000000000
+      internalID: -6037096584607151910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_277
+      rect:
+        serializedVersion: 2
+        x: 2861
+        y: 971
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ac1414d1c735fc0800000000000000
+      internalID: -3507323219700757878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_278
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 977
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752052e07f7c4c560800000000000000
+      internalID: 7333205957174166103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_279
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 947
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50934b8e0feaad000800000000000000
+      internalID: 61553894642432261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_280
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 911
+        width: 112
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907402c2289518010800000000000000
+      internalID: 1189330192223454985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_281
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 929
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6414a59f2d405a0800000000000000
+      internalID: -6555883189141682484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_282
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 941
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc346b1e9f0febe60800000000000000
+      internalID: 7980080545771439051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_283
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 935
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f021b181a144ac610800000000000000
+      internalID: 1642199892994232847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_284
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 899
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece55b1c4f4e6aef0800000000000000
+      internalID: -97138602068844850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_285
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 893
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061ea3be809d799c0800000000000000
+      internalID: -3920426318273257120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_286
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 481
+        width: 370
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7d9239e53d4d230800000000000000
+      internalID: 3662784800108435428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_287
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 595
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2a9c8157a565450800000000000000
+      internalID: 6077144206156604126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_288
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 601
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dad03d90df769410800000000000000
+      internalID: 1483513661232306904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_289
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 541
+        width: 112
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7281aa9e84e0800800000000000000
+      internalID: 580481570395662257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_290
+      rect:
+        serializedVersion: 2
+        x: 2729
+        y: 577
+        width: 58
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44915aa582e44a00800000000000000
+      internalID: 739965302511604813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_291
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 589
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6522df30d8320b0800000000000000
+      internalID: -5754600850578057528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_292
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 511
+        width: 100
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e46912fc30785450800000000000000
+      internalID: 6077731104198583523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_293
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 583
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef9d1876baad16a0800000000000000
+      internalID: -6476832988412928027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_294
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 571
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f23d20eddf793930800000000000000
+      internalID: 4123467524759958259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_295
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 577
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ba6a5bac79af440800000000000000
+      internalID: 4970452035643550612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_296
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 547
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65711455ae4096310800000000000000
+      internalID: 1398654563774437206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_297
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 547
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c672327021bb5480800000000000000
+      internalID: -8909332684909414711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_298
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 541
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098fb7e0288dca7a0800000000000000
+      internalID: -6364474120280999792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_299
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 529
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f33df842222c260800000000000000
+      internalID: 7116287901625958252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_300
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 529
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec3c3590a24cd840800000000000000
+      internalID: 5250144523073109219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_301
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 81
+        width: 370
+        height: 494
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd22ad2638200f10800000000000000
+      internalID: 2233829628334714309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_302
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 81
+        width: 376
+        height: 494
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e09c0c1c07d0960800000000000000
+      internalID: 7569830526145072783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_303
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 535
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e648bd774f6e8840800000000000000
+      internalID: 5228238570266314472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_304
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 517
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bf9247fba4d9da0800000000000000
+      internalID: -5936506547656328356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_305
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 529
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495a7a1f0d9274260800000000000000
+      internalID: 7081674916447626644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_306
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 81
+        width: 370
+        height: 446
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad75292281ba3d30800000000000000
+      internalID: 4412033957557009829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_307
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 511
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8516f51f490205220800000000000000
+      internalID: 2472512019503210840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_308
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 517
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0763caccc2740a900800000000000000
+      internalID: 693632600353027696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_309
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 499
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f30964e1a6d01a70800000000000000
+      internalID: 8795766063064744953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_310
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 493
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358f2cae541889da0800000000000000
+      internalID: -5937853971396626349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_311
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 481
+        width: 340
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1ac79febaa8fa50800000000000000
+      internalID: 6555176994843959779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_312
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 493
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e0bccd237586e0800000000000000
+      internalID: -1835934632538741161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_313
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 481
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c45d7fe65f423520800000000000000
+      internalID: 2680291963042616516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_314
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 481
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d2e8be27edbc470800000000000000
+      internalID: 8416064913831505248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_315
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 81
+        width: 370
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6562960ef1efdc580800000000000000
+      internalID: -8805102283577022890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ojo2_316
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 81
+        width: 370
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9bb13b6f4aeeda0800000000000000
+      internalID: -5913607881217033800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 25c6827661419164cbadfff8d076acb3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ojo2_0: 5078722317030277756
+      ojo2_1: 3997512701963973519
+      ojo2_10: 7783807640918222961
+      ojo2_100: 8251060763702131266
+      ojo2_101: -8304964650083568265
+      ojo2_102: -3107092172902049340
+      ojo2_103: 4120942100217254964
+      ojo2_104: 9070411660327408184
+      ojo2_105: 6638470754284107609
+      ojo2_106: 8123424834860730486
+      ojo2_107: 6402282996266243004
+      ojo2_108: 2807130881521160156
+      ojo2_109: 9146524275885048175
+      ojo2_11: -8279400322626607875
+      ojo2_110: -5335012244001734180
+      ojo2_111: -6160140051792848895
+      ojo2_112: -7089999527837736321
+      ojo2_113: 1929934157280845731
+      ojo2_114: -1735704901990254948
+      ojo2_115: -2282332418708402600
+      ojo2_116: -1149642115485658111
+      ojo2_117: 1125864335540036076
+      ojo2_118: 2315450879959491735
+      ojo2_119: 7560279126073855672
+      ojo2_12: 6906865269545538190
+      ojo2_120: -2074190248607110983
+      ojo2_121: -5273921007588690060
+      ojo2_122: -9158963054669112322
+      ojo2_123: -356588620361287891
+      ojo2_124: -1010073501890623279
+      ojo2_125: -6217487430141226262
+      ojo2_126: -6175641718579095813
+      ojo2_127: -8119714242406802365
+      ojo2_128: -6078813402769577670
+      ojo2_129: -1196550744344083385
+      ojo2_13: -3112638525689656654
+      ojo2_130: 29199904064364314
+      ojo2_131: -514706994598288027
+      ojo2_132: -1485632082762156468
+      ojo2_133: 6139770076981772166
+      ojo2_134: 1030814667315488593
+      ojo2_135: -4975865460776298985
+      ojo2_136: -8195740323136819338
+      ojo2_137: -8830823897497514699
+      ojo2_138: 4319619988488583665
+      ojo2_139: 468635515604136687
+      ojo2_14: -7926411114274408479
+      ojo2_140: 6986636684086716190
+      ojo2_141: 2157590050888272683
+      ojo2_142: -1852129442450880628
+      ojo2_143: 4797504989671796081
+      ojo2_144: 261019637256054522
+      ojo2_145: 2861759719541105236
+      ojo2_146: -265200630304279894
+      ojo2_147: 570945139035867904
+      ojo2_148: 2948789917558290083
+      ojo2_149: -933379412696294226
+      ojo2_15: 393334365025742460
+      ojo2_150: -1521084685406553936
+      ojo2_151: 6893395057012297529
+      ojo2_152: 8362001646324609549
+      ojo2_153: -3552362943443316486
+      ojo2_154: 5035439578246638486
+      ojo2_155: -7769552061179869770
+      ojo2_156: 2460775725609564629
+      ojo2_157: 1368541170584094080
+      ojo2_158: 3383107325354591826
+      ojo2_159: -2930944547981528957
+      ojo2_16: -951824619054770384
+      ojo2_160: -8460635939494782564
+      ojo2_161: 519138983890825547
+      ojo2_162: -5220505383579099327
+      ojo2_163: -7757487219670403876
+      ojo2_164: -4247013402712679117
+      ojo2_165: 4832679070531573722
+      ojo2_166: 713960473784821873
+      ojo2_167: 8016665638982671444
+      ojo2_168: 7968285504457395371
+      ojo2_169: -1945276225446435625
+      ojo2_17: 5722269299924688673
+      ojo2_170: -1104546477293947734
+      ojo2_171: 5410143761905484311
+      ojo2_172: 3609319372174448645
+      ojo2_173: -7918049199902019345
+      ojo2_174: -6808101159441303493
+      ojo2_175: 2580709637139750981
+      ojo2_176: 987903027865538674
+      ojo2_177: -8731291499041196256
+      ojo2_178: -6204714268624644017
+      ojo2_179: 6053604615225715949
+      ojo2_18: 3974756706267926155
+      ojo2_180: 406415053128477004
+      ojo2_181: -2068312197775053250
+      ojo2_182: 3153652864216368431
+      ojo2_183: -8560121317344397984
+      ojo2_184: -5037725275781986174
+      ojo2_185: -7233674672555224971
+      ojo2_186: 7166208306363238346
+      ojo2_187: -2880620217458294071
+      ojo2_188: 3248634249521225353
+      ojo2_189: -718771657337225687
+      ojo2_19: 3040524249969147000
+      ojo2_190: -8603879105180367939
+      ojo2_191: -963915671789027991
+      ojo2_192: 420793371255038101
+      ojo2_193: -2634826822862541562
+      ojo2_194: 7144351573684882643
+      ojo2_195: -3329696505960551149
+      ojo2_196: 724919006690156321
+      ojo2_197: -2522240013294182348
+      ojo2_198: 3776065081979737727
+      ojo2_199: -4501000452722873617
+      ojo2_2: 3583762895678516425
+      ojo2_20: -5467680910413875025
+      ojo2_200: -919735999239822715
+      ojo2_201: 3811303509139354357
+      ojo2_202: 8173887816163675399
+      ojo2_203: -8800282552257951443
+      ojo2_204: -6656968699000514616
+      ojo2_205: 2029930831657225297
+      ojo2_206: -3147136125948584059
+      ojo2_207: -8415581339193854534
+      ojo2_208: 4949674042439276383
+      ojo2_209: -1811847688135167435
+      ojo2_21: 6099723002162657045
+      ojo2_210: 1210389244079054815
+      ojo2_211: -816404640495639640
+      ojo2_212: 5549221098137501233
+      ojo2_213: -1015107921213058292
+      ojo2_214: -4255239997906585467
+      ojo2_215: 7815519310662144314
+      ojo2_216: 925016854978901398
+      ojo2_217: 2752987938856936118
+      ojo2_218: 8141357001853482328
+      ojo2_219: -4108417819001120057
+      ojo2_22: -7890501196254548205
+      ojo2_220: -8530239343373317384
+      ojo2_221: 3413290770358911951
+      ojo2_222: 2037886683487138870
+      ojo2_223: 110035133248142217
+      ojo2_224: -6453279619780004078
+      ojo2_225: 1943472678040760647
+      ojo2_226: -2819617056359027152
+      ojo2_227: 8687595206671990358
+      ojo2_228: -4790140086197721027
+      ojo2_229: 2332301318896224473
+      ojo2_23: -3969314994494034380
+      ojo2_230: -1310632806262460180
+      ojo2_231: 6323871797940438643
+      ojo2_232: 7376439353818865954
+      ojo2_233: 7817011434524123160
+      ojo2_234: -8252761608297193282
+      ojo2_235: 4990613538867767377
+      ojo2_236: 3916937275764171128
+      ojo2_237: -4001072070512845801
+      ojo2_238: -6033668455700902458
+      ojo2_239: 59830477825461739
+      ojo2_24: 6543088425454788792
+      ojo2_240: -4354625678915645487
+      ojo2_241: -9215397497562425161
+      ojo2_242: 1803660282999535818
+      ojo2_243: 363389260944915040
+      ojo2_244: -2816346647766151338
+      ojo2_245: -756186097979751234
+      ojo2_246: 3624757423228406395
+      ojo2_247: 5053814853806452528
+      ojo2_248: -8859218322340292836
+      ojo2_249: -5696758992299290547
+      ojo2_25: 5903044722144075510
+      ojo2_250: -4976851308756797042
+      ojo2_251: -3429646116914054158
+      ojo2_252: 6506961950542685847
+      ojo2_253: 6728122587833403966
+      ojo2_254: -4819568721224938891
+      ojo2_255: -4067496263972204159
+      ojo2_256: -6692809412894229755
+      ojo2_257: 8052249241649200542
+      ojo2_258: 2428242200252633212
+      ojo2_259: -1176904742563768839
+      ojo2_26: -1221015995229021269
+      ojo2_260: -6785437214542734454
+      ojo2_261: -8493718861551800329
+      ojo2_262: 6115212134233635365
+      ojo2_263: 4737000039501064390
+      ojo2_264: 106919767671092292
+      ojo2_265: -5225331101825943396
+      ojo2_266: -6404637270766359236
+      ojo2_267: 7664576696962712833
+      ojo2_268: 1782478363752154688
+      ojo2_269: -2930522275725261590
+      ojo2_27: 4962242917173526882
+      ojo2_270: -5487868923737072778
+      ojo2_271: -5463949413187189469
+      ojo2_272: -6483775845263238298
+      ojo2_273: -5319073624896018657
+      ojo2_274: -9221782169445907551
+      ojo2_275: -3090242727072103387
+      ojo2_276: -6037096584607151910
+      ojo2_277: -3507323219700757878
+      ojo2_278: 7333205957174166103
+      ojo2_279: 61553894642432261
+      ojo2_28: -6114060436458059517
+      ojo2_280: 1189330192223454985
+      ojo2_281: -6555883189141682484
+      ojo2_282: 7980080545771439051
+      ojo2_283: 1642199892994232847
+      ojo2_284: -97138602068844850
+      ojo2_285: -3920426318273257120
+      ojo2_286: 3662784800108435428
+      ojo2_287: 6077144206156604126
+      ojo2_288: 1483513661232306904
+      ojo2_289: 580481570395662257
+      ojo2_29: -1205418939600821783
+      ojo2_290: 739965302511604813
+      ojo2_291: -5754600850578057528
+      ojo2_292: 6077731104198583523
+      ojo2_293: -6476832988412928027
+      ojo2_294: 4123467524759958259
+      ojo2_295: 4970452035643550612
+      ojo2_296: 1398654563774437206
+      ojo2_297: -8909332684909414711
+      ojo2_298: -6364474120280999792
+      ojo2_299: 7116287901625958252
+      ojo2_3: -3967323323059010176
+      ojo2_30: 2169691248317734564
+      ojo2_300: 5250144523073109219
+      ojo2_301: 2233829628334714309
+      ojo2_302: 7569830526145072783
+      ojo2_303: 5228238570266314472
+      ojo2_304: -5936506547656328356
+      ojo2_305: 7081674916447626644
+      ojo2_306: 4412033957557009829
+      ojo2_307: 2472512019503210840
+      ojo2_308: 693632600353027696
+      ojo2_309: 8795766063064744953
+      ojo2_31: 4829524595228809259
+      ojo2_310: -5937853971396626349
+      ojo2_311: 6555176994843959779
+      ojo2_312: -1835934632538741161
+      ojo2_313: 2680291963042616516
+      ojo2_314: 8416064913831505248
+      ojo2_315: -8805102283577022890
+      ojo2_316: -5913607881217033800
+      ojo2_32: 114453334416079101
+      ojo2_33: 1245354056432896357
+      ojo2_34: -2938127114294219597
+      ojo2_35: -4168675310329890834
+      ojo2_36: -1738809093972013923
+      ojo2_37: -6632732290695226016
+      ojo2_38: -8418741969357749899
+      ojo2_39: -2108332214506915324
+      ojo2_4: -5802615639491931020
+      ojo2_40: 2485676455576526367
+      ojo2_41: 211284860734791260
+      ojo2_42: 2391890843899864501
+      ojo2_43: 3286468626258081613
+      ojo2_44: 4095855839271328410
+      ojo2_45: 6053558839982076252
+      ojo2_46: -479387236305884255
+      ojo2_47: -4126036745737947494
+      ojo2_48: 5735459406053805478
+      ojo2_49: 3706461678477639365
+      ojo2_5: -7150159604142810690
+      ojo2_50: -3319200333071985446
+      ojo2_51: 315311275371551542
+      ojo2_52: -787785791113696167
+      ojo2_53: 1726691483476333380
+      ojo2_54: 3117238023600897744
+      ojo2_55: 8442866472487629051
+      ojo2_56: 3891414685873493169
+      ojo2_57: 758557885278515061
+      ojo2_58: 2756992372851119870
+      ojo2_59: -4521773675001189436
+      ojo2_6: -7850724808540252753
+      ojo2_60: 597047860965266871
+      ojo2_61: 318301202685741120
+      ojo2_62: 2590028011254857523
+      ojo2_63: -7340593364243471594
+      ojo2_64: -567383435322868628
+      ojo2_65: -8517942259338845572
+      ojo2_66: -1641104067002984530
+      ojo2_67: 7902081954790164865
+      ojo2_68: 2875728591362379648
+      ojo2_69: -6171581983111906062
+      ojo2_7: 2397517582002636344
+      ojo2_70: -5891628730076166549
+      ojo2_71: -4411969442532563471
+      ojo2_72: -2650737600159449116
+      ojo2_73: 6338386642503122973
+      ojo2_74: -592977276496105744
+      ojo2_75: 8905236571991652940
+      ojo2_76: 4422464966913191208
+      ojo2_77: 5103685450882502344
+      ojo2_78: -6173123553545081568
+      ojo2_79: 1060200446620336188
+      ojo2_8: -6611197841944129927
+      ojo2_80: -1782061617797650880
+      ojo2_81: -8167173010726866406
+      ojo2_82: 629794221408560117
+      ojo2_83: 4899810760023973796
+      ojo2_84: -4859286135869818923
+      ojo2_85: -3015715265076911263
+      ojo2_86: 1888582680326744689
+      ojo2_87: 4789014835987591649
+      ojo2_88: -1082199876286897603
+      ojo2_89: 8860430192301253010
+      ojo2_9: -5989828961285658601
+      ojo2_90: -3122786221136473383
+      ojo2_91: 3813539445907979518
+      ojo2_92: -484963689915868318
+      ojo2_93: 8706191369735907593
+      ojo2_94: -3223021001343090370
+      ojo2_95: 2542744225941154101
+      ojo2_96: -6226653266284358982
+      ojo2_97: 4818504034149253304
+      ojo2_98: 1193176841045385584
+      ojo2_99: 8165246793185742301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

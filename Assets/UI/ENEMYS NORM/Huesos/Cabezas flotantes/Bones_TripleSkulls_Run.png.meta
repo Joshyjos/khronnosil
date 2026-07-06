@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: c48b88f0eed8f8d4883fd066a5e14ccb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2499726546738561116
+    second: Bones_TripleSkulls_Run_0
+  - first:
+      213: 7737334205416993001
+    second: Bones_TripleSkulls_Run_1
+  - first:
+      213: -1624039103874134946
+    second: Bones_TripleSkulls_Run_2
+  - first:
+      213: 2318386563832905466
+    second: Bones_TripleSkulls_Run_3
+  - first:
+      213: 1282736460142227334
+    second: Bones_TripleSkulls_Run_4
+  - first:
+      213: -4307895069041178490
+    second: Bones_TripleSkulls_Run_5
+  - first:
+      213: 8370734103835499627
+    second: Bones_TripleSkulls_Run_6
+  - first:
+      213: 5224054876688229664
+    second: Bones_TripleSkulls_Run_7
+  - first:
+      213: -5755226136668469434
+    second: Bones_TripleSkulls_Run_8
+  - first:
+      213: -6328775798125298964
+    second: Bones_TripleSkulls_Run_9
+  - first:
+      213: -4143709904978580358
+    second: Bones_TripleSkulls_Run_10
+  - first:
+      213: 7110805744451072929
+    second: Bones_TripleSkulls_Run_11
+  - first:
+      213: -569853319454211038
+    second: Bones_TripleSkulls_Run_12
+  - first:
+      213: -5639083116935557996
+    second: Bones_TripleSkulls_Run_13
+  - first:
+      213: -774083428951315511
+    second: Bones_TripleSkulls_Run_14
+  - first:
+      213: -935914207675654904
+    second: Bones_TripleSkulls_Run_15
+  - first:
+      213: -5257096087044258127
+    second: Bones_TripleSkulls_Run_16
+  - first:
+      213: -230585686105981993
+    second: Bones_TripleSkulls_Run_17
+  - first:
+      213: -889695632242319587
+    second: Bones_TripleSkulls_Run_18
+  - first:
+      213: 2748557098626888068
+    second: Bones_TripleSkulls_Run_19
+  - first:
+      213: -7446749609104497860
+    second: Bones_TripleSkulls_Run_20
+  - first:
+      213: -3466227230063682845
+    second: Bones_TripleSkulls_Run_21
+  - first:
+      213: 3919828440730677888
+    second: Bones_TripleSkulls_Run_22
+  - first:
+      213: 5366295381545516555
+    second: Bones_TripleSkulls_Run_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 82
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afb80a23ff2f4dd0800000000000000
+      internalID: -2499726546738561116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0fb563778806b60800000000000000
+      internalID: 7737334205416993001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c0d302a014679e0800000000000000
+      internalID: -1624039103874134946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 90
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe7c45eb409c2020800000000000000
+      internalID: 2318386563832905466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_4
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 83
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f2837a3023dc110800000000000000
+      internalID: 1282736460142227334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 91
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688c42842484734c0800000000000000
+      internalID: -4307895069041178490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 84
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cdc504152da2470800000000000000
+      internalID: 8370734103835499627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 90
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025262c6b329f7840800000000000000
+      internalID: 5224054876688229664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_8
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 75
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64705d932545120b0800000000000000
+      internalID: -5755226136668469434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 77
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf6a161fbab28a0800000000000000
+      internalID: -6328775798125298964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_10
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 77
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ceb75bbc59e76c0800000000000000
+      internalID: -4143709904978580358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_11
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 77
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a330d06628aea260800000000000000
+      internalID: 7110805744451072929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_12
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224cad7dc697718f0800000000000000
+      internalID: -569853319454211038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 25
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c472448c3fdb1b0800000000000000
+      internalID: -5639083116935557996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_14
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 17
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb27def837e145f0800000000000000
+      internalID: -774083428951315511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 25
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d504f9cf6f203f0800000000000000
+      internalID: -935914207675654904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_16
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 18
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b681ad46fa0b07b0800000000000000
+      internalID: -5257096087044258127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 24
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbfc594a8bccccf0800000000000000
+      internalID: -230585686105981993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_18
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 18
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fdaf9498a27a3f0800000000000000
+      internalID: -889695632242319587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_19
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 25
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481b8846e16d42620800000000000000
+      internalID: 2748557098626888068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_20
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c332c026fa4d7a890800000000000000
+      internalID: -7446749609104497860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_21
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 10
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea9449f2bc75efc0800000000000000
+      internalID: -3466227230063682845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_22
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 10
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082b93ed237066630800000000000000
+      internalID: 3919828440730677888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Run_23
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ef6d8b739e87a40800000000000000
+      internalID: 5366295381545516555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_TripleSkulls_Run_0: -2499726546738561116
+      Bones_TripleSkulls_Run_1: 7737334205416993001
+      Bones_TripleSkulls_Run_10: -4143709904978580358
+      Bones_TripleSkulls_Run_11: 7110805744451072929
+      Bones_TripleSkulls_Run_12: -569853319454211038
+      Bones_TripleSkulls_Run_13: -5639083116935557996
+      Bones_TripleSkulls_Run_14: -774083428951315511
+      Bones_TripleSkulls_Run_15: -935914207675654904
+      Bones_TripleSkulls_Run_16: -5257096087044258127
+      Bones_TripleSkulls_Run_17: -230585686105981993
+      Bones_TripleSkulls_Run_18: -889695632242319587
+      Bones_TripleSkulls_Run_19: 2748557098626888068
+      Bones_TripleSkulls_Run_2: -1624039103874134946
+      Bones_TripleSkulls_Run_20: -7446749609104497860
+      Bones_TripleSkulls_Run_21: -3466227230063682845
+      Bones_TripleSkulls_Run_22: 3919828440730677888
+      Bones_TripleSkulls_Run_23: 5366295381545516555
+      Bones_TripleSkulls_Run_3: 2318386563832905466
+      Bones_TripleSkulls_Run_4: 1282736460142227334
+      Bones_TripleSkulls_Run_5: -4307895069041178490
+      Bones_TripleSkulls_Run_6: 8370734103835499627
+      Bones_TripleSkulls_Run_7: 5224054876688229664
+      Bones_TripleSkulls_Run_8: -5755226136668469434
+      Bones_TripleSkulls_Run_9: -6328775798125298964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

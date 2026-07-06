@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: b87afc90ff892244398b8b1fe4758fc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3614659914929865696
+    second: Tentaclime_Full_0
+  - first:
+      213: -7672022967360659082
+    second: Tentaclime_Full_1
+  - first:
+      213: -6602278572670860358
+    second: Tentaclime_Full_2
+  - first:
+      213: -8246410493104753670
+    second: Tentaclime_Full_3
+  - first:
+      213: 5000457644399395598
+    second: Tentaclime_Full_4
+  - first:
+      213: 5796061059534331110
+    second: Tentaclime_Full_5
+  - first:
+      213: -942839903972655238
+    second: Tentaclime_Full_6
+  - first:
+      213: 8836916266640437603
+    second: Tentaclime_Full_7
+  - first:
+      213: 1576044374844634232
+    second: Tentaclime_Full_8
+  - first:
+      213: -839599172912982319
+    second: Tentaclime_Full_9
+  - first:
+      213: -4892268748241203615
+    second: Tentaclime_Full_10
+  - first:
+      213: -2409243774813281109
+    second: Tentaclime_Full_11
+  - first:
+      213: -3143266827286933125
+    second: Tentaclime_Full_12
+  - first:
+      213: -3547364935871070767
+    second: Tentaclime_Full_13
+  - first:
+      213: 3406203097635946643
+    second: Tentaclime_Full_14
+  - first:
+      213: -3920213888198172379
+    second: Tentaclime_Full_15
+  - first:
+      213: 8247474369531309732
+    second: Tentaclime_Full_16
+  - first:
+      213: 1882842834982820538
+    second: Tentaclime_Full_17
+  - first:
+      213: 3271042423049971438
+    second: Tentaclime_Full_18
+  - first:
+      213: -7346701202334523868
+    second: Tentaclime_Full_19
+  - first:
+      213: 8048195780965675649
+    second: Tentaclime_Full_20
+  - first:
+      213: 3980851298178849853
+    second: Tentaclime_Full_21
+  - first:
+      213: -7813369707210725784
+    second: Tentaclime_Full_22
+  - first:
+      213: -2526179865164111442
+    second: Tentaclime_Full_23
+  - first:
+      213: 6852587154840896618
+    second: Tentaclime_Full_24
+  - first:
+      213: 1918652428700530816
+    second: Tentaclime_Full_25
+  - first:
+      213: 757025314976017694
+    second: Tentaclime_Full_26
+  - first:
+      213: 5755191537034760520
+    second: Tentaclime_Full_27
+  - first:
+      213: 2420976681821239052
+    second: Tentaclime_Full_28
+  - first:
+      213: 6241843425693949609
+    second: Tentaclime_Full_29
+  - first:
+      213: -2446693871876669576
+    second: Tentaclime_Full_30
+  - first:
+      213: -4170299303223518691
+    second: Tentaclime_Full_31
+  - first:
+      213: -5512609938993875519
+    second: Tentaclime_Full_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tentaclime_Full_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 335
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cf2ca65f526ddc0800000000000000
+      internalID: -3614659914929865696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 335
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67164d162cf778590800000000000000
+      internalID: -7672022967360659082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 335
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3c7c75e9eff54a0800000000000000
+      internalID: -6602278572670860358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 335
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3ff6e095dde8d80800000000000000
+      internalID: -8246410493104753670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 335
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0300d8ebb1356540800000000000000
+      internalID: 5000457644399395598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 335
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec940623debf6050800000000000000
+      internalID: 5796061059534331110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 271
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f75ab4a1c5ae2f0800000000000000
+      internalID: -942839903972655238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_7
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 271
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36179f6468803aa70800000000000000
+      internalID: 8836916266640437603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_8
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 271
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874fdd8320c3fd510800000000000000
+      internalID: 1576044374844634232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 271
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d65fc820052954f0800000000000000
+      internalID: -839599172912982319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_10
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 271
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e865b6e7b2b1cb0800000000000000
+      internalID: -4892268748241203615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 272
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4eee03d85a09ed0800000000000000
+      internalID: -2409243774813281109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 213
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b711b4d697fd064d0800000000000000
+      internalID: -3143266827286933125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 212
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd7ab4b26a35cec0800000000000000
+      internalID: -3547364935871070767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_14
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 207
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3900d63aba3454f20800000000000000
+      internalID: 3406203097635946643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 207
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52125662d3a9899c0800000000000000
+      internalID: -3920213888198172379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 207
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae6d0afd3ae47270800000000000000
+      internalID: 8247474369531309732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_17
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 207
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba5a0b2593312a10800000000000000
+      internalID: 1882842834982820538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_18
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 143
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee66027c0c3156d20800000000000000
+      internalID: 3271042423049971438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_19
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 143
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e5ae35e264b0a90800000000000000
+      internalID: -7346701202334523868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_20
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 143
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182b14feb6fe0bf60800000000000000
+      internalID: 8048195780965675649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_21
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 143
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c5a9b0a23de3730800000000000000
+      internalID: 3980851298178849853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_22
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 143
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86628e6f5a5519390800000000000000
+      internalID: -7813369707210725784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_23
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 143
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea126220cc431fcd0800000000000000
+      internalID: -2526179865164111442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_24
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 79
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6442b4f5b7491f50800000000000000
+      internalID: 6852587154840896618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_25
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 79
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088b22ce73c60aa10800000000000000
+      internalID: 1918652428700530816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_26
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 79
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1daf19538e718a00800000000000000
+      internalID: 757025314976017694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_27
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 79
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8419a4be53c8edf40800000000000000
+      internalID: 5755191537034760520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_28
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 79
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0775791779099120800000000000000
+      internalID: 2420976681821239052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_29
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 79
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae5814668b7f9650800000000000000
+      internalID: 6241843425693949609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 15
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f7aacf2e89b0ed0800000000000000
+      internalID: -2446693871876669576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_31
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 15
+        width: 33
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a9d4001ee1026c0800000000000000
+      internalID: -4170299303223518691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tentaclime_Full_32
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 15
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c57bf0b7764f73b0800000000000000
+      internalID: -5512609938993875519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tentaclime_Full_0: -3614659914929865696
+      Tentaclime_Full_1: -7672022967360659082
+      Tentaclime_Full_10: -4892268748241203615
+      Tentaclime_Full_11: -2409243774813281109
+      Tentaclime_Full_12: -3143266827286933125
+      Tentaclime_Full_13: -3547364935871070767
+      Tentaclime_Full_14: 3406203097635946643
+      Tentaclime_Full_15: -3920213888198172379
+      Tentaclime_Full_16: 8247474369531309732
+      Tentaclime_Full_17: 1882842834982820538
+      Tentaclime_Full_18: 3271042423049971438
+      Tentaclime_Full_19: -7346701202334523868
+      Tentaclime_Full_2: -6602278572670860358
+      Tentaclime_Full_20: 8048195780965675649
+      Tentaclime_Full_21: 3980851298178849853
+      Tentaclime_Full_22: -7813369707210725784
+      Tentaclime_Full_23: -2526179865164111442
+      Tentaclime_Full_24: 6852587154840896618
+      Tentaclime_Full_25: 1918652428700530816
+      Tentaclime_Full_26: 757025314976017694
+      Tentaclime_Full_27: 5755191537034760520
+      Tentaclime_Full_28: 2420976681821239052
+      Tentaclime_Full_29: 6241843425693949609
+      Tentaclime_Full_3: -8246410493104753670
+      Tentaclime_Full_30: -2446693871876669576
+      Tentaclime_Full_31: -4170299303223518691
+      Tentaclime_Full_32: -5512609938993875519
+      Tentaclime_Full_4: 5000457644399395598
+      Tentaclime_Full_5: 5796061059534331110
+      Tentaclime_Full_6: -942839903972655238
+      Tentaclime_Full_7: 8836916266640437603
+      Tentaclime_Full_8: 1576044374844634232
+      Tentaclime_Full_9: -839599172912982319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

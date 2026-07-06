@@ -1,0 +1,1232 @@
+fileFormatVersion: 2
+guid: 04634e73de50d5c4ebe84e426b9591dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3060218990549274117
+    second: Bones_Marksman_Full_0
+  - first:
+      213: -6535414387022413717
+    second: Bones_Marksman_Full_1
+  - first:
+      213: -3257517759355361910
+    second: Bones_Marksman_Full_2
+  - first:
+      213: 2385914871382275283
+    second: Bones_Marksman_Full_3
+  - first:
+      213: 7692356157270341137
+    second: Bones_Marksman_Full_4
+  - first:
+      213: 545548027571522254
+    second: Bones_Marksman_Full_5
+  - first:
+      213: -4969773981393871101
+    second: Bones_Marksman_Full_6
+  - first:
+      213: -3151239959603576907
+    second: Bones_Marksman_Full_7
+  - first:
+      213: 3514426945251811432
+    second: Bones_Marksman_Full_8
+  - first:
+      213: -5521545122240361076
+    second: Bones_Marksman_Full_9
+  - first:
+      213: -571594625904835727
+    second: Bones_Marksman_Full_10
+  - first:
+      213: -4744701864975824587
+    second: Bones_Marksman_Full_11
+  - first:
+      213: 1378518094819472226
+    second: Bones_Marksman_Full_12
+  - first:
+      213: 5465474069964130530
+    second: Bones_Marksman_Full_13
+  - first:
+      213: 667754912197045902
+    second: Bones_Marksman_Full_14
+  - first:
+      213: -5052748168720727869
+    second: Bones_Marksman_Full_15
+  - first:
+      213: -7686291095658946338
+    second: Bones_Marksman_Full_16
+  - first:
+      213: -3802327610204168817
+    second: Bones_Marksman_Full_17
+  - first:
+      213: 1789922469925313222
+    second: Bones_Marksman_Full_18
+  - first:
+      213: -8458196521214069300
+    second: Bones_Marksman_Full_19
+  - first:
+      213: -81788227993181667
+    second: Bones_Marksman_Full_20
+  - first:
+      213: -9034881255820917834
+    second: Bones_Marksman_Full_21
+  - first:
+      213: 7318106837938389334
+    second: Bones_Marksman_Full_22
+  - first:
+      213: -252989262748723487
+    second: Bones_Marksman_Full_23
+  - first:
+      213: 5426898770641386743
+    second: Bones_Marksman_Full_24
+  - first:
+      213: -3870820921710599783
+    second: Bones_Marksman_Full_25
+  - first:
+      213: -7125736765892170302
+    second: Bones_Marksman_Full_26
+  - first:
+      213: 2426600836195480407
+    second: Bones_Marksman_Full_27
+  - first:
+      213: -7885612366172081579
+    second: Bones_Marksman_Full_28
+  - first:
+      213: 224021535908347660
+    second: Bones_Marksman_Full_29
+  - first:
+      213: 357009764622367140
+    second: Bones_Marksman_Full_30
+  - first:
+      213: -3005629254514778875
+    second: Bones_Marksman_Full_31
+  - first:
+      213: -8261584387407786847
+    second: Bones_Marksman_Full_32
+  - first:
+      213: 219176494046700931
+    second: Bones_Marksman_Full_33
+  - first:
+      213: 8706124049508006755
+    second: Bones_Marksman_Full_34
+  - first:
+      213: -5457775580172469841
+    second: Bones_Marksman_Full_35
+  - first:
+      213: -443669365079778118
+    second: Bones_Marksman_Full_36
+  - first:
+      213: 7111914315257011756
+    second: Bones_Marksman_Full_37
+  - first:
+      213: -5003631164305432517
+    second: Bones_Marksman_Full_38
+  - first:
+      213: -5571696752567580279
+    second: Bones_Marksman_Full_39
+  - first:
+      213: -5616004687682076846
+    second: Bones_Marksman_Full_40
+  - first:
+      213: -303368859201449327
+    second: Bones_Marksman_Full_41
+  - first:
+      213: -6257141543899830179
+    second: Bones_Marksman_Full_42
+  - first:
+      213: -749549746945960966
+    second: Bones_Marksman_Full_43
+  - first:
+      213: -2277204665122240827
+    second: Bones_Marksman_Full_44
+  - first:
+      213: 2781582296420352009
+    second: Bones_Marksman_Full_45
+  - first:
+      213: 6297775877127556265
+    second: Bones_Marksman_Full_46
+  - first:
+      213: -6564629174254842173
+    second: Bones_Marksman_Full_47
+  - first:
+      213: -7661878808845390447
+    second: Bones_Marksman_Full_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 383
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1f765ba0be785d0800000000000000
+      internalID: -3060218990549274117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 383
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b604d89bd3b8d45a0800000000000000
+      internalID: -6535414387022413717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 383
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85e8106bd8fac2d0800000000000000
+      internalID: -3257517759355361910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 383
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4ff053fe87c1120800000000000000
+      internalID: 2385914871382275283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 383
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11633ef4b2db0ca60800000000000000
+      internalID: 7692356157270341137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_5
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 383
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecac0576a0d229700800000000000000
+      internalID: 545548027571522254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 383
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f1a0915e0d70bb0800000000000000
+      internalID: -4969773981393871101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 319
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfffc5e3fb8444d0800000000000000
+      internalID: -3151239959603576907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_8
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 319
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860abccbfa0c5c030800000000000000
+      internalID: 3514426945251811432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_9
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 319
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d829937f78f53b0800000000000000
+      internalID: -5521545122240361076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 319
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1738b6757b94118f0800000000000000
+      internalID: -571594625904835727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_11
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 319
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5398bf4dace672eb0800000000000000
+      internalID: -4744701864975824587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_12
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 319
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b92e47ea712310800000000000000
+      internalID: 1378518094819472226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_13
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 319
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8025595b349db40800000000000000
+      internalID: 5465474069964130530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 255
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ee6820e87544900800000000000000
+      internalID: 667754912197045902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 255
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c045e7af4801e9b0800000000000000
+      internalID: -5052748168720727869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 255
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed02003e8fec45590800000000000000
+      internalID: -7686291095658946338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_17
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 255
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dde122f2b6b3bc0800000000000000
+      internalID: -3802327610204168817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_18
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 255
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca5363c00517d810800000000000000
+      internalID: 1789922469925313222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_19
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 255
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc53790d3137e9a80800000000000000
+      internalID: -8458196521214069300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_20
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 255
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1268ab3a0e6ddef0800000000000000
+      internalID: -81788227993181667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_21
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 191
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b385fedd57ad9280800000000000000
+      internalID: -9034881255820917834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 191
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651cca765632f8560800000000000000
+      internalID: 7318106837938389334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_23
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 191
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6dfdd1b933d7cf0800000000000000
+      internalID: -252989262748723487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_24
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 191
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc7510dda7305b40800000000000000
+      internalID: 5426898770641386743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 191
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9912a4451e4184ac0800000000000000
+      internalID: -3870820921710599783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_26
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 191
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd6e0a4a2c4c1d90800000000000000
+      internalID: -7125736765892170302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_27
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 127
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753f8159a940da120800000000000000
+      internalID: 2426600836195480407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_28
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 127
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552b2ed255da09290800000000000000
+      internalID: -7885612366172081579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_29
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 127
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fbad56662eb1300800000000000000
+      internalID: 224021535908347660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_30
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 126
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a979a94d7a54f400800000000000000
+      internalID: 357009764622367140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_31
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 129
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ddf161e1cd946d0800000000000000
+      internalID: -3005629254514778875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_38
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30208867f78f8ab0800000000000000
+      internalID: -5003631164305432517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_40
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 63
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ff7cdcd71ff02b0800000000000000
+      internalID: -5616004687682076846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_43
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 57
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af35dc7f9701995f0800000000000000
+      internalID: -749549746945960966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_44
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 63
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6c6861c6eb560e0800000000000000
+      internalID: -2277204665122240827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_45
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 63
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90086a37c5a2a9620800000000000000
+      internalID: 2781582296420352009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_46
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 63
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac463f0bc1366750800000000000000
+      internalID: 6297775877127556265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_47
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 63
+        width: 54
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cecf520c80c5e4a0800000000000000
+      internalID: -6564629174254842173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Marksman_Full_48
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 63
+        width: 56
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d6da651d98ba590800000000000000
+      internalID: -7661878808845390447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1fbb80ec57b22de41910769680e2b620
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_Marksman_Full_0: -3060218990549274117
+      Bones_Marksman_Full_1: -6535414387022413717
+      Bones_Marksman_Full_10: -571594625904835727
+      Bones_Marksman_Full_11: -4744701864975824587
+      Bones_Marksman_Full_12: 1378518094819472226
+      Bones_Marksman_Full_13: 5465474069964130530
+      Bones_Marksman_Full_14: 667754912197045902
+      Bones_Marksman_Full_15: -5052748168720727869
+      Bones_Marksman_Full_16: -7686291095658946338
+      Bones_Marksman_Full_17: -3802327610204168817
+      Bones_Marksman_Full_18: 1789922469925313222
+      Bones_Marksman_Full_19: -8458196521214069300
+      Bones_Marksman_Full_2: -3257517759355361910
+      Bones_Marksman_Full_20: -81788227993181667
+      Bones_Marksman_Full_21: -9034881255820917834
+      Bones_Marksman_Full_22: 7318106837938389334
+      Bones_Marksman_Full_23: -252989262748723487
+      Bones_Marksman_Full_24: 5426898770641386743
+      Bones_Marksman_Full_25: -3870820921710599783
+      Bones_Marksman_Full_26: -7125736765892170302
+      Bones_Marksman_Full_27: 2426600836195480407
+      Bones_Marksman_Full_28: -7885612366172081579
+      Bones_Marksman_Full_29: 224021535908347660
+      Bones_Marksman_Full_3: 2385914871382275283
+      Bones_Marksman_Full_30: 357009764622367140
+      Bones_Marksman_Full_31: -3005629254514778875
+      Bones_Marksman_Full_32: -8261584387407786847
+      Bones_Marksman_Full_33: 219176494046700931
+      Bones_Marksman_Full_34: 8706124049508006755
+      Bones_Marksman_Full_35: -5457775580172469841
+      Bones_Marksman_Full_36: -443669365079778118
+      Bones_Marksman_Full_37: 7111914315257011756
+      Bones_Marksman_Full_38: -5003631164305432517
+      Bones_Marksman_Full_39: -5571696752567580279
+      Bones_Marksman_Full_4: 7692356157270341137
+      Bones_Marksman_Full_40: -5616004687682076846
+      Bones_Marksman_Full_41: -303368859201449327
+      Bones_Marksman_Full_42: -6257141543899830179
+      Bones_Marksman_Full_43: -749549746945960966
+      Bones_Marksman_Full_44: -2277204665122240827
+      Bones_Marksman_Full_45: 2781582296420352009
+      Bones_Marksman_Full_46: 6297775877127556265
+      Bones_Marksman_Full_47: -6564629174254842173
+      Bones_Marksman_Full_48: -7661878808845390447
+      Bones_Marksman_Full_5: 545548027571522254
+      Bones_Marksman_Full_6: -4969773981393871101
+      Bones_Marksman_Full_7: -3151239959603576907
+      Bones_Marksman_Full_8: 3514426945251811432
+      Bones_Marksman_Full_9: -5521545122240361076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 07e565c23bddabd42b0c9ccb16bcf369
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3885854118442627140
+    second: Zomblime_Full_0
+  - first:
+      213: -8336049964647197560
+    second: Zomblime_Full_1
+  - first:
+      213: 4588114739166242858
+    second: Zomblime_Full_2
+  - first:
+      213: -5992067235017094928
+    second: Zomblime_Full_3
+  - first:
+      213: -2611626575483588953
+    second: Zomblime_Full_4
+  - first:
+      213: 2839289350032085315
+    second: Zomblime_Full_5
+  - first:
+      213: 2982140684262937508
+    second: Zomblime_Full_6
+  - first:
+      213: -300081437802927643
+    second: Zomblime_Full_7
+  - first:
+      213: -6638024812642531741
+    second: Zomblime_Full_8
+  - first:
+      213: 3945242853568175340
+    second: Zomblime_Full_9
+  - first:
+      213: -6431336590293779481
+    second: Zomblime_Full_10
+  - first:
+      213: 1009755303936749023
+    second: Zomblime_Full_11
+  - first:
+      213: -2602664823124018876
+    second: Zomblime_Full_12
+  - first:
+      213: 3017543224143236628
+    second: Zomblime_Full_13
+  - first:
+      213: 983285325098438502
+    second: Zomblime_Full_14
+  - first:
+      213: -8057822574235564514
+    second: Zomblime_Full_15
+  - first:
+      213: 8433260263336538300
+    second: Zomblime_Full_16
+  - first:
+      213: 5662726253436993548
+    second: Zomblime_Full_17
+  - first:
+      213: -3095432106261438374
+    second: Zomblime_Full_18
+  - first:
+      213: 8314369477888107868
+    second: Zomblime_Full_19
+  - first:
+      213: -500830854681532901
+    second: Zomblime_Full_20
+  - first:
+      213: 1520350180090157979
+    second: Zomblime_Full_21
+  - first:
+      213: -4435239793279978603
+    second: Zomblime_Full_22
+  - first:
+      213: 632960200767864879
+    second: Zomblime_Full_23
+  - first:
+      213: -7850529291413299196
+    second: Zomblime_Full_24
+  - first:
+      213: 4566775723877951452
+    second: Zomblime_Full_25
+  - first:
+      213: 358782353151828620
+    second: Zomblime_Full_26
+  - first:
+      213: -3092637262934314717
+    second: Zomblime_Full_27
+  - first:
+      213: 6707264573510348914
+    second: Zomblime_Full_28
+  - first:
+      213: 1923896745268487681
+    second: Zomblime_Full_29
+  - first:
+      213: -2563427899277306948
+    second: Zomblime_Full_30
+  - first:
+      213: -3594151077604632844
+    second: Zomblime_Full_31
+  - first:
+      213: -3500494641704051821
+    second: Zomblime_Full_32
+  - first:
+      213: -9129520559256241192
+    second: Zomblime_Full_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zomblime_Full_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 319
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440f2ca8bb35de530800000000000000
+      internalID: 3885854118442627140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 319
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884db4339b6605c80800000000000000
+      internalID: -8336049964647197560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28ecb0eb024caf30800000000000000
+      internalID: 4588114739166242858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_3
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 319
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f88c8ad896e7dca0800000000000000
+      internalID: -5992067235017094928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_4
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 319
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aea4527773a1cbd0800000000000000
+      internalID: -2611626575483588953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_5
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 319
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3415633ee9e276720800000000000000
+      internalID: 2839289350032085315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 255
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a39bbbf621b26920800000000000000
+      internalID: 2982140684262937508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 255
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e96110b585e5dbf0800000000000000
+      internalID: -300081437802927643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 255
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36686384a9ff0e3a0800000000000000
+      internalID: -6638024812642531741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_9
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 255
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec5497f87150c630800000000000000
+      internalID: 3945242853568175340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_10
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 255
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb3190227d4fb6a0800000000000000
+      internalID: -6431336590293779481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_11
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 255
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd6739591f530e00800000000000000
+      internalID: 1009755303936749023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 191
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449b944022a71ebd0800000000000000
+      internalID: -2602664823124018876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 192
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ec171239770e920800000000000000
+      internalID: 3017543224143236628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_14
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 191
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fc8532bc455ad00800000000000000
+      internalID: 983285325098438502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_15
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 191
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16c0979f0ddc2090800000000000000
+      internalID: -8057822574235564514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 191
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb077963785f80570800000000000000
+      internalID: 8433260263336538300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_17
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 191
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00046c668b069e40800000000000000
+      internalID: 5662726253436993548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 127
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50a2ff46e0da05d0800000000000000
+      internalID: -3095432106261438374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 127
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55eedc1df2926370800000000000000
+      internalID: 8314369477888107868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 127
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16e62ebdf0bc09f0800000000000000
+      internalID: -500830854681532901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_21
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 127
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b99720f6e591510800000000000000
+      internalID: 1520350180090157979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_22
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 130
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593bedb28ecd272c0800000000000000
+      internalID: -4435239793279978603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_23
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 130
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f208ab3f2f9b8c800800000000000000
+      internalID: 632960200767864879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 64
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400e28e04315d0390800000000000000
+      internalID: -7850529291413299196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_25
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 63
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd76f963352706f30800000000000000
+      internalID: 4566775723877951452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_26
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 63
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c822b4736a6aaf400800000000000000
+      internalID: 358782353151828620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_27
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 63
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321f9ab7bceb415d0800000000000000
+      internalID: -3092637262934314717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_28
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 63
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27075aec79df41d50800000000000000
+      internalID: 6707264573510348914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_29
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106224685ed03ba10800000000000000
+      internalID: 1923896745268487681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3104048efdc6cd0800000000000000
+      internalID: -2563427899277306948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_31
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6d94633a20f1ec0800000000000000
+      internalID: -3594151077604632844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_32
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b52177baebb6fc0800000000000000
+      internalID: -3500494641704051821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zomblime_Full_33
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 0
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbf7efeb6d6d4180800000000000000
+      internalID: -9129520559256241192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zomblime_Full_0: 3885854118442627140
+      Zomblime_Full_1: -8336049964647197560
+      Zomblime_Full_10: -6431336590293779481
+      Zomblime_Full_11: 1009755303936749023
+      Zomblime_Full_12: -2602664823124018876
+      Zomblime_Full_13: 3017543224143236628
+      Zomblime_Full_14: 983285325098438502
+      Zomblime_Full_15: -8057822574235564514
+      Zomblime_Full_16: 8433260263336538300
+      Zomblime_Full_17: 5662726253436993548
+      Zomblime_Full_18: -3095432106261438374
+      Zomblime_Full_19: 8314369477888107868
+      Zomblime_Full_2: 4588114739166242858
+      Zomblime_Full_20: -500830854681532901
+      Zomblime_Full_21: 1520350180090157979
+      Zomblime_Full_22: -4435239793279978603
+      Zomblime_Full_23: 632960200767864879
+      Zomblime_Full_24: -7850529291413299196
+      Zomblime_Full_25: 4566775723877951452
+      Zomblime_Full_26: 358782353151828620
+      Zomblime_Full_27: -3092637262934314717
+      Zomblime_Full_28: 6707264573510348914
+      Zomblime_Full_29: 1923896745268487681
+      Zomblime_Full_3: -5992067235017094928
+      Zomblime_Full_30: -2563427899277306948
+      Zomblime_Full_31: -3594151077604632844
+      Zomblime_Full_32: -3500494641704051821
+      Zomblime_Full_33: -9129520559256241192
+      Zomblime_Full_4: -2611626575483588953
+      Zomblime_Full_5: 2839289350032085315
+      Zomblime_Full_6: 2982140684262937508
+      Zomblime_Full_7: -300081437802927643
+      Zomblime_Full_8: -6638024812642531741
+      Zomblime_Full_9: 3945242853568175340
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

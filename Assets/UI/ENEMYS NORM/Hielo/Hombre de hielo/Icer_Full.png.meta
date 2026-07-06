@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: f9332ff285058894fa618f394b5cd4a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 373949083180810491
+    second: Icer_Full_0
+  - first:
+      213: -1378354244521471915
+    second: Icer_Full_1
+  - first:
+      213: 3798187159132531348
+    second: Icer_Full_2
+  - first:
+      213: 1886838129710349248
+    second: Icer_Full_3
+  - first:
+      213: -4054470570676480955
+    second: Icer_Full_4
+  - first:
+      213: -1001346406008516059
+    second: Icer_Full_5
+  - first:
+      213: 8416413674296512384
+    second: Icer_Full_6
+  - first:
+      213: 5560596347680899622
+    second: Icer_Full_7
+  - first:
+      213: 5929647661640859969
+    second: Icer_Full_8
+  - first:
+      213: -8598037653449820105
+    second: Icer_Full_9
+  - first:
+      213: 971008985332944097
+    second: Icer_Full_10
+  - first:
+      213: 7786134962410584571
+    second: Icer_Full_11
+  - first:
+      213: 5569647505177167115
+    second: Icer_Full_12
+  - first:
+      213: 3292735390773278290
+    second: Icer_Full_13
+  - first:
+      213: -4768551393304628574
+    second: Icer_Full_14
+  - first:
+      213: -4424481909371593593
+    second: Icer_Full_15
+  - first:
+      213: -1633767845641827648
+    second: Icer_Full_16
+  - first:
+      213: 8949000134342638942
+    second: Icer_Full_17
+  - first:
+      213: 2177308591081497051
+    second: Icer_Full_18
+  - first:
+      213: 2869073431982929063
+    second: Icer_Full_19
+  - first:
+      213: 5242741843984507187
+    second: Icer_Full_20
+  - first:
+      213: -6604752779625568134
+    second: Icer_Full_21
+  - first:
+      213: 6501941497694866102
+    second: Icer_Full_22
+  - first:
+      213: 2465832878562170186
+    second: Icer_Full_23
+  - first:
+      213: 6895027654634562119
+    second: Icer_Full_24
+  - first:
+      213: 2499152798000713644
+    second: Icer_Full_25
+  - first:
+      213: -2153901465199023633
+    second: Icer_Full_26
+  - first:
+      213: 1582587498811180868
+    second: Icer_Full_27
+  - first:
+      213: 8027335684841265597
+    second: Icer_Full_28
+  - first:
+      213: 848811562067368254
+    second: Icer_Full_29
+  - first:
+      213: -1371762196379909090
+    second: Icer_Full_30
+  - first:
+      213: 1952828582036468362
+    second: Icer_Full_31
+  - first:
+      213: 5880973073304210584
+    second: Icer_Full_32
+  - first:
+      213: -164334752383534535
+    second: Icer_Full_33
+  - first:
+      213: 2919929526821892640
+    second: Icer_Full_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icer_Full_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 335
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0431bb5b8803500800000000000000
+      internalID: 373949083180810491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 335
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55055a01e1a1fdce0800000000000000
+      internalID: -1378354244521471915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 335
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a6b8af81fd5b430800000000000000
+      internalID: 3798187159132531348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 335
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb3c0638456f2a10800000000000000
+      internalID: 1886838129710349248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 335
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5449d8a5f70abb7c0800000000000000
+      internalID: -4054470570676480955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 335
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5229fb4cfb08a12f0800000000000000
+      internalID: -1001346406008516059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 271
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f0f2b05ab1dc470800000000000000
+      internalID: 8416413674296512384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_7
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 271
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622cadabae43b2d40800000000000000
+      internalID: 5560596347680899622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 271
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1414453b1275a4250800000000000000
+      internalID: 5929647661640859969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_9
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 271
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738b0bcfe42ada880800000000000000
+      internalID: -8598037653449820105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_10
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 271
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec8b7c0787b97d00800000000000000
+      internalID: 971008985332944097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 271
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf97bbfde78ed0c60800000000000000
+      internalID: 7786134962410584571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 207
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05c93e85ec5b4d40800000000000000
+      internalID: 5569647505177167115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 208
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256f56a646522bd20800000000000000
+      internalID: 3292735390773278290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_14
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 210
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a232ecc5c3b2ddb0800000000000000
+      internalID: -4768551393304628574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 207
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c93c435251992c0800000000000000
+      internalID: -4424481909371593593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 207
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca401becc0b359e0800000000000000
+      internalID: -1633767845641827648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_17
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 207
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d7a66553c313c70800000000000000
+      internalID: 8949000134342638942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_18
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 143
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1a1d1b0aa573e10800000000000000
+      internalID: 2177308591081497051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 143
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a47adbd51ff0d720800000000000000
+      internalID: 2869073431982929063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_20
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 143
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331e5cb0ee5f1c840800000000000000
+      internalID: 5242741843984507187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_21
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 143
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78e42527543754a0800000000000000
+      internalID: -6604752779625568134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_22
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 143
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba4978e7598b3a50800000000000000
+      internalID: 6501941497694866102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_23
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 143
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a455d2240f5683220800000000000000
+      internalID: 2465832878562170186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 79
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742ecf6de1f00bf50800000000000000
+      internalID: 6895027654634562119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_25
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 79
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf814c8a36cea220800000000000000
+      internalID: 2499152798000713644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_26
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 79
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe96e9d770ecb12e0800000000000000
+      internalID: -2153901465199023633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_27
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 79
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4474d9cf1fa76f510800000000000000
+      internalID: 1582587498811180868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_28
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 79
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9d7c35643d66f60800000000000000
+      internalID: 8027335684841265597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_29
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 79
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3915465e9597cb00800000000000000
+      internalID: 848811562067368254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_30
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 15
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e144770ec8586fce0800000000000000
+      internalID: -1371762196379909090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_31
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 15
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a827383bf37d91b10800000000000000
+      internalID: 1952828582036468362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_32
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c4fe7f9d96d9150800000000000000
+      internalID: 5880973073304210584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_33
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 15
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a7de3d96a28bdf0800000000000000
+      internalID: -164334752383534535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icer_Full_34
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 15
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022b4672f6ca58820800000000000000
+      internalID: 2919929526821892640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icer_Full_0: 373949083180810491
+      Icer_Full_1: -1378354244521471915
+      Icer_Full_10: 971008985332944097
+      Icer_Full_11: 7786134962410584571
+      Icer_Full_12: 5569647505177167115
+      Icer_Full_13: 3292735390773278290
+      Icer_Full_14: -4768551393304628574
+      Icer_Full_15: -4424481909371593593
+      Icer_Full_16: -1633767845641827648
+      Icer_Full_17: 8949000134342638942
+      Icer_Full_18: 2177308591081497051
+      Icer_Full_19: 2869073431982929063
+      Icer_Full_2: 3798187159132531348
+      Icer_Full_20: 5242741843984507187
+      Icer_Full_21: -6604752779625568134
+      Icer_Full_22: 6501941497694866102
+      Icer_Full_23: 2465832878562170186
+      Icer_Full_24: 6895027654634562119
+      Icer_Full_25: 2499152798000713644
+      Icer_Full_26: -2153901465199023633
+      Icer_Full_27: 1582587498811180868
+      Icer_Full_28: 8027335684841265597
+      Icer_Full_29: 848811562067368254
+      Icer_Full_3: 1886838129710349248
+      Icer_Full_30: -1371762196379909090
+      Icer_Full_31: 1952828582036468362
+      Icer_Full_32: 5880973073304210584
+      Icer_Full_33: -164334752383534535
+      Icer_Full_34: 2919929526821892640
+      Icer_Full_4: -4054470570676480955
+      Icer_Full_5: -1001346406008516059
+      Icer_Full_6: 8416413674296512384
+      Icer_Full_7: 5560596347680899622
+      Icer_Full_8: 5929647661640859969
+      Icer_Full_9: -8598037653449820105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

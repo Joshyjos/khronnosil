@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 2d91489726e899f40a2c0d52c1565db3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4467651006216954286
+    second: Bones_Thrower_Death_0
+  - first:
+      213: -6939550858189447473
+    second: Bones_Thrower_Death_1
+  - first:
+      213: -4816727642590738793
+    second: Bones_Thrower_Death_2
+  - first:
+      213: 7002929365305697786
+    second: Bones_Thrower_Death_3
+  - first:
+      213: 3432981378439926939
+    second: Bones_Thrower_Death_4
+  - first:
+      213: -8174383743720482276
+    second: Bones_Thrower_Death_5
+  - first:
+      213: 8817093608794760664
+    second: Bones_Thrower_Death_6
+  - first:
+      213: -2555568662888388859
+    second: Bones_Thrower_Death_7
+  - first:
+      213: 5446512965258538393
+    second: Bones_Thrower_Death_8
+  - first:
+      213: 4540203766726046198
+    second: Bones_Thrower_Death_9
+  - first:
+      213: -1343011541519142636
+    second: Bones_Thrower_Death_10
+  - first:
+      213: -5147178494237199922
+    second: Bones_Thrower_Death_11
+  - first:
+      213: -8653593676007275643
+    second: Bones_Thrower_Death_12
+  - first:
+      213: -1835130200101523999
+    second: Bones_Thrower_Death_13
+  - first:
+      213: -5460568517039574150
+    second: Bones_Thrower_Death_14
+  - first:
+      213: -2664923234604735704
+    second: Bones_Thrower_Death_15
+  - first:
+      213: -4378131057299083758
+    second: Bones_Thrower_Death_16
+  - first:
+      213: -7085564695731107935
+    second: Bones_Thrower_Death_17
+  - first:
+      213: -3822125082505509157
+    second: Bones_Thrower_Death_18
+  - first:
+      213: -4183306451392643720
+    second: Bones_Thrower_Death_19
+  - first:
+      213: 3919827944687797749
+    second: Bones_Thrower_Death_20
+  - first:
+      213: 4801098513837683137
+    second: Bones_Thrower_Death_21
+  - first:
+      213: -1611830625231262188
+    second: Bones_Thrower_Death_22
+  - first:
+      213: -2289882689406392080
+    second: Bones_Thrower_Death_23
+  - first:
+      213: 3746203593277970638
+    second: Bones_Thrower_Death_24
+  - first:
+      213: 2877650985328308461
+    second: Bones_Thrower_Death_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea16af56be8400e30800000000000000
+      internalID: 4467651006216954286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 146
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce5cd40343c1bf90800000000000000
+      internalID: -6939550858189447473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 146
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796039baabb872db0800000000000000
+      internalID: -4816727642590738793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_3
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 155
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5a23697276f2160800000000000000
+      internalID: 7002929365305697786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_4
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 149
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94517eff5664af20800000000000000
+      internalID: 3432981378439926939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 136
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a10d97b41ce8e80800000000000000
+      internalID: -8174383743720482276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_6
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 151
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d524971ceb9c5a70800000000000000
+      internalID: 8817093608794760664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 127
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507ea6157dbc88cd0800000000000000
+      internalID: -2555568662888388859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 127
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d6bce5fa6e59b40800000000000000
+      internalID: 5446512965258538393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_9
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 135
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1b893554b020f30800000000000000
+      internalID: 4540203766726046198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 140
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411708a5e1aac5de0800000000000000
+      internalID: -1343011541519142636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_11
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 129
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1367f2e6c8198b0800000000000000
+      internalID: -5147178494237199922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_12
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583050f766248e780800000000000000
+      internalID: -8653593676007275643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed6b525ece4886e0800000000000000
+      internalID: -1835130200101523999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_14
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 137
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73bc267dd92834b0800000000000000
+      internalID: -5460568517039574150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_15
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 127
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82323bfff6a440bd0800000000000000
+      internalID: -2664923234604735704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_16
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 127
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e259deff0cd33c0800000000000000
+      internalID: -4378131057299083758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_17
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 127
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a706ed33740bad90800000000000000
+      internalID: -7085564695731107935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_18
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 127
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6062aec7515fac0800000000000000
+      internalID: -3822125082505509157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_19
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d342252f8e1f5c0800000000000000
+      internalID: -4183306451392643720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_20
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f504cf5fb6066630800000000000000
+      internalID: 3919827944687797749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_21
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 67
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c173f839ade0a240800000000000000
+      internalID: 4801098513837683137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 63
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41eaef01690a1a9e0800000000000000
+      internalID: -1611830625231262188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_23
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 63
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8ad9883d3b830e0800000000000000
+      internalID: -2289882689406392080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_24
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 64
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec810a1e1503df330800000000000000
+      internalID: 3746203593277970638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Thrower_Death_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 75
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0fb0023587fe720800000000000000
+      internalID: 2877650985328308461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_Thrower_Death_0: 4467651006216954286
+      Bones_Thrower_Death_1: -6939550858189447473
+      Bones_Thrower_Death_10: -1343011541519142636
+      Bones_Thrower_Death_11: -5147178494237199922
+      Bones_Thrower_Death_12: -8653593676007275643
+      Bones_Thrower_Death_13: -1835130200101523999
+      Bones_Thrower_Death_14: -5460568517039574150
+      Bones_Thrower_Death_15: -2664923234604735704
+      Bones_Thrower_Death_16: -4378131057299083758
+      Bones_Thrower_Death_17: -7085564695731107935
+      Bones_Thrower_Death_18: -3822125082505509157
+      Bones_Thrower_Death_19: -4183306451392643720
+      Bones_Thrower_Death_2: -4816727642590738793
+      Bones_Thrower_Death_20: 3919827944687797749
+      Bones_Thrower_Death_21: 4801098513837683137
+      Bones_Thrower_Death_22: -1611830625231262188
+      Bones_Thrower_Death_23: -2289882689406392080
+      Bones_Thrower_Death_24: 3746203593277970638
+      Bones_Thrower_Death_25: 2877650985328308461
+      Bones_Thrower_Death_3: 7002929365305697786
+      Bones_Thrower_Death_4: 3432981378439926939
+      Bones_Thrower_Death_5: -8174383743720482276
+      Bones_Thrower_Death_6: 8817093608794760664
+      Bones_Thrower_Death_7: -2555568662888388859
+      Bones_Thrower_Death_8: 5446512965258538393
+      Bones_Thrower_Death_9: 4540203766726046198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: bec3786243f468b4ca826225f5434413
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2868597343357862193
+    second: Bones_TripleSkulls_Attack_Start_0
+  - first:
+      213: 7226263834789188974
+    second: Bones_TripleSkulls_Attack_Start_1
+  - first:
+      213: -7466998215027321906
+    second: Bones_TripleSkulls_Attack_Start_2
+  - first:
+      213: 2547729804595488991
+    second: Bones_TripleSkulls_Attack_Start_3
+  - first:
+      213: -224144066003180348
+    second: Bones_TripleSkulls_Attack_Start_4
+  - first:
+      213: 965673553719527044
+    second: Bones_TripleSkulls_Attack_Start_5
+  - first:
+      213: 355798185882036147
+    second: Bones_TripleSkulls_Attack_Start_6
+  - first:
+      213: -6310808008214403792
+    second: Bones_TripleSkulls_Attack_Start_7
+  - first:
+      213: -7799264440438310970
+    second: Bones_TripleSkulls_Attack_Start_8
+  - first:
+      213: -8485745441151836828
+    second: Bones_TripleSkulls_Attack_Start_9
+  - first:
+      213: -2398398720492712994
+    second: Bones_TripleSkulls_Attack_Start_10
+  - first:
+      213: 2428452797916058377
+    second: Bones_TripleSkulls_Attack_Start_11
+  - first:
+      213: -7346304098541712465
+    second: Bones_TripleSkulls_Attack_Start_12
+  - first:
+      213: 6522404840744502064
+    second: Bones_TripleSkulls_Attack_Start_13
+  - first:
+      213: -2114795702990597715
+    second: Bones_TripleSkulls_Attack_Start_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 89
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1318976d51e4fc720800000000000000
+      internalID: 2868597343357862193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 92
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e659cdddba8d84460800000000000000
+      internalID: 7226263834789188974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec312de6fa4ef5890800000000000000
+      internalID: -7466998215027321906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_3
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 98
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8e69242ca5b5320800000000000000
+      internalID: 2547729804595488991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 82
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c46e57d82ea3ecf0800000000000000
+      internalID: -224144066003180348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 75
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48601721bf2c66d00800000000000000
+      internalID: 965673553719527044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b72a31a09c00f400800000000000000
+      internalID: 355798185882036147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_7
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 75
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035a0b87d818b68a0800000000000000
+      internalID: -6310808008214403792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7b65e405273c390800000000000000
+      internalID: -7799264440438310970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_9
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 74
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d11cd0b739c3a80800000000000000
+      internalID: -8485745441151836828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_10
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 83
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbc74b221d27bed0800000000000000
+      internalID: -2398398720492712994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_11
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 71
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903179504f893b120800000000000000
+      internalID: 2428452797916058377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_12
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 35
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabcc62485fac0a90800000000000000
+      internalID: -7346304098541712465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_13
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 19
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0334ddd35ac348a50800000000000000
+      internalID: 6522404840744502064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_TripleSkulls_Attack_Start_14
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 6
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da119b6438cb6a2e0800000000000000
+      internalID: -2114795702990597715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_TripleSkulls_Attack_Start_0: 2868597343357862193
+      Bones_TripleSkulls_Attack_Start_1: 7226263834789188974
+      Bones_TripleSkulls_Attack_Start_10: -2398398720492712994
+      Bones_TripleSkulls_Attack_Start_11: 2428452797916058377
+      Bones_TripleSkulls_Attack_Start_12: -7346304098541712465
+      Bones_TripleSkulls_Attack_Start_13: 6522404840744502064
+      Bones_TripleSkulls_Attack_Start_14: -2114795702990597715
+      Bones_TripleSkulls_Attack_Start_2: -7466998215027321906
+      Bones_TripleSkulls_Attack_Start_3: 2547729804595488991
+      Bones_TripleSkulls_Attack_Start_4: -224144066003180348
+      Bones_TripleSkulls_Attack_Start_5: 965673553719527044
+      Bones_TripleSkulls_Attack_Start_6: 355798185882036147
+      Bones_TripleSkulls_Attack_Start_7: -6310808008214403792
+      Bones_TripleSkulls_Attack_Start_8: -7799264440438310970
+      Bones_TripleSkulls_Attack_Start_9: -8485745441151836828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

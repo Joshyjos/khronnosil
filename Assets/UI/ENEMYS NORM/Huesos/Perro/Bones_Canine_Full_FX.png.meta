@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 7ac4d9e0b2dd8c948adba80e7b6926c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3465230134836416092
+    second: Bones_Canine_Full_FX_0
+  - first:
+      213: 9047465079965148084
+    second: Bones_Canine_Full_FX_1
+  - first:
+      213: 4068100657985231852
+    second: Bones_Canine_Full_FX_2
+  - first:
+      213: -1321721068767773234
+    second: Bones_Canine_Full_FX_3
+  - first:
+      213: -4840533936248621661
+    second: Bones_Canine_Full_FX_4
+  - first:
+      213: 4424651904470080957
+    second: Bones_Canine_Full_FX_5
+  - first:
+      213: 118214831825707915
+    second: Bones_Canine_Full_FX_6
+  - first:
+      213: 2769403070733591573
+    second: Bones_Canine_Full_FX_7
+  - first:
+      213: 7424888658687198808
+    second: Bones_Canine_Full_FX_8
+  - first:
+      213: -8163868692000710695
+    second: Bones_Canine_Full_FX_9
+  - first:
+      213: -6424042663471886573
+    second: Bones_Canine_Full_FX_10
+  - first:
+      213: 8144281479127363563
+    second: Bones_Canine_Full_FX_11
+  - first:
+      213: -7428869160605895505
+    second: Bones_Canine_Full_FX_12
+  - first:
+      213: -5055361942835722982
+    second: Bones_Canine_Full_FX_13
+  - first:
+      213: 3866284903730319744
+    second: Bones_Canine_Full_FX_14
+  - first:
+      213: 4752440126334363494
+    second: Bones_Canine_Full_FX_15
+  - first:
+      213: -3146766224828263076
+    second: Bones_Canine_Full_FX_16
+  - first:
+      213: 7209310570373207993
+    second: Bones_Canine_Full_FX_17
+  - first:
+      213: -2508137515858083663
+    second: Bones_Canine_Full_FX_18
+  - first:
+      213: -7817971862874755129
+    second: Bones_Canine_Full_FX_19
+  - first:
+      213: 8925040037970799616
+    second: Bones_Canine_Full_FX_20
+  - first:
+      213: -3489763793793908150
+    second: Bones_Canine_Full_FX_21
+  - first:
+      213: 7433784137510237390
+    second: Bones_Canine_Full_FX_22
+  - first:
+      213: -853169617052850512
+    second: Bones_Canine_Full_FX_23
+  - first:
+      213: 1515563539456657440
+    second: Bones_Canine_Full_FX_24
+  - first:
+      213: -2186506817999605602
+    second: Bones_Canine_Full_FX_25
+  - first:
+      213: -2667564270133854411
+    second: Bones_Canine_Full_FX_26
+  - first:
+      213: 5353902092067134503
+    second: Bones_Canine_Full_FX_27
+  - first:
+      213: -3004777481259735760
+    second: Bones_Canine_Full_FX_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 127
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e47e3b278f61030800000000000000
+      internalID: 3465230134836416092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 127
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3e2110e8d0f8d70800000000000000
+      internalID: 9047465079965148084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 127
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb1eb5aefbc47830800000000000000
+      internalID: 4068100657985231852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 127
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd72f3d0bd48ade0800000000000000
+      internalID: -1321721068767773234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 127
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a57daef708f2dcb0800000000000000
+      internalID: -4840533936248621661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_5
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 127
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdd1bcd675876d30800000000000000
+      internalID: 4424651904470080957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 100
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83672263cbf3a100800000000000000
+      internalID: 118214831825707915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_7
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 96
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514a3fe7b65ee6620800000000000000
+      internalID: 2769403070733591573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 95
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85680e575e08a0760800000000000000
+      internalID: 7424888658687198808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 95
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df5d5cbdac14be80800000000000000
+      internalID: -8163868692000710695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_10
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 95
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fcdcdcb3739d6a0800000000000000
+      internalID: -6424042663471886573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_11
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 95
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befed22eadc460170800000000000000
+      internalID: 8144281479127363563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa43b37bbda57e890800000000000000
+      internalID: -7428869160605895505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_13
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 63
+        width: 42
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a158f32f81fb7d9b0800000000000000
+      internalID: -5055361942835722982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 63
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0811d4fa2adc7a530800000000000000
+      internalID: 3866284903730319744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 64
+        width: 43
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667e87a8d1f04f140800000000000000
+      internalID: 4752440126334363494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 64
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c551ae17ac07454d0800000000000000
+      internalID: -3146766224828263076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 63
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7509664cd9c0460800000000000000
+      internalID: 7209310570373207993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 31
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0c27fc73e413dd0800000000000000
+      internalID: -2508137515858083663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_19
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 31
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfe959130cf08390800000000000000
+      internalID: -7817971862874755129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_20
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 31
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c636da0ac1cdb70800000000000000
+      internalID: 8925040037970799616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_21
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 31
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4205e0b15ed19fc0800000000000000
+      internalID: -3489763793793908150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 31
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec43b35894b1a2760800000000000000
+      internalID: 7433784137510237390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_23
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 31
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a86ae0cee824f0800000000000000
+      internalID: -853169617052850512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 42
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02809d3620d580510800000000000000
+      internalID: 1515563539456657440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 43
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f92632a7f7a1e0800000000000000
+      internalID: -2186506817999605602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fb52ffd68eafad0800000000000000
+      internalID: -2667564270133854411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cd1e72691ec4a40800000000000000
+      internalID: 5353902092067134503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bones_Canine_Full_FX_28
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035ab600dc2ec46d0800000000000000
+      internalID: -3004777481259735760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bones_Canine_Full_FX_0: 3465230134836416092
+      Bones_Canine_Full_FX_1: 9047465079965148084
+      Bones_Canine_Full_FX_10: -6424042663471886573
+      Bones_Canine_Full_FX_11: 8144281479127363563
+      Bones_Canine_Full_FX_12: -7428869160605895505
+      Bones_Canine_Full_FX_13: -5055361942835722982
+      Bones_Canine_Full_FX_14: 3866284903730319744
+      Bones_Canine_Full_FX_15: 4752440126334363494
+      Bones_Canine_Full_FX_16: -3146766224828263076
+      Bones_Canine_Full_FX_17: 7209310570373207993
+      Bones_Canine_Full_FX_18: -2508137515858083663
+      Bones_Canine_Full_FX_19: -7817971862874755129
+      Bones_Canine_Full_FX_2: 4068100657985231852
+      Bones_Canine_Full_FX_20: 8925040037970799616
+      Bones_Canine_Full_FX_21: -3489763793793908150
+      Bones_Canine_Full_FX_22: 7433784137510237390
+      Bones_Canine_Full_FX_23: -853169617052850512
+      Bones_Canine_Full_FX_24: 1515563539456657440
+      Bones_Canine_Full_FX_25: -2186506817999605602
+      Bones_Canine_Full_FX_26: -2667564270133854411
+      Bones_Canine_Full_FX_27: 5353902092067134503
+      Bones_Canine_Full_FX_28: -3004777481259735760
+      Bones_Canine_Full_FX_3: -1321721068767773234
+      Bones_Canine_Full_FX_4: -4840533936248621661
+      Bones_Canine_Full_FX_5: 4424651904470080957
+      Bones_Canine_Full_FX_6: 118214831825707915
+      Bones_Canine_Full_FX_7: 2769403070733591573
+      Bones_Canine_Full_FX_8: 7424888658687198808
+      Bones_Canine_Full_FX_9: -8163868692000710695
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
